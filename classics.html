@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>红色经典作品库 — 红色记忆·百年征程</title>
+    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/classics.css">
+</head>
+<body>
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-content">
+            <div class="loader-star">★</div>
+            <div class="loader-text">红色经典 · 加载中</div>
+        </div>
+    </div>
+
+    <div class="particles" id="particles"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand">
+                <div class="emblem">
+                    <svg viewBox="0 0 40 40" fill="none">
+                        <circle cx="20" cy="20" r="18" stroke="#FFD700" stroke-width="1.5" fill="none"/>
+                        <path d="M20 8 L22 16 L30 16 L24 21 L26 29 L20 24 L14 29 L16 21 L10 16 L18 16 Z" fill="#FFD700"/>
+                    </svg>
+                </div>
+                <span>红色记忆·百年征程</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li class="nav-dropdown">
+                    <a href="index.html" class="nav-dropbtn">百年征程</a>
+                    <div class="nav-dropdown-content">
+                        <a href="index.html#era1">开天辟地</a>
+                        <a href="index.html#era2">改天换地</a>
+                        <a href="index.html#era3">翻天覆地</a>
+                        <a href="index.html#era4">惊天动地</a>
+                        <a href="index.html#milestones">辉煌成就</a>
+                    </div>
+                </li>
+                <li><a href="spirit.html">精神谱系</a></li>
+                <li><a href="heroes.html">英雄人物</a></li>
+                <li><a href="classics.html" class="active">经典作品</a></li>
+            </ul>
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="classics-hero">
+        <div class="classics-hero-content">
+            <div class="classics-emblem">
+                <svg width="80" height="80" viewBox="0 0 60 60" fill="none">
+                    <path d="M30 4 L34 22 L52 22 L38 33 L43 51 L30 40 L17 51 L22 33 L8 22 L26 22 Z" fill="#FFD700" stroke="#B8860B" stroke-width="0.5"/>
+                </svg>
+            </div>
+            <h1>红色经典作品库</h1>
+            <p class="classics-subtitle">品读红色经典 传承革命精神</p>
+            <div class="classics-divider"></div>
+            <p class="classics-desc">一百年来，中国涌现出大量优秀的红色文艺作品，它们以独特的艺术形式记录历史、讴歌英雄、弘扬精神。这些作品是中华民族宝贵的精神财富，激励着一代又一代中华儿女为实现中华民族伟大复兴的中国梦而奋斗。</p>
+        </div>
+        <div class="scroll-hint">
+            <span>向下探索</span>
+            <div class="arrow"></div>
+        </div>
+    </section>
+
+    <section class="classics-categories">
+        <div class="container">
+            <div class="category-grid">
+                <div class="category-card" data-category="literature">
+                    <h3>红色文学</h3>
+                    <p>小说、诗歌、散文等文学佳作</p>
+                </div>
+                <div class="category-card" data-category="film">
+                    <h3>红色影视</h3>
+                    <p>电影、电视剧等视听经典</p>
+                </div>
+                <div class="category-card" data-category="music">
+                    <h3>革命歌曲</h3>
+                    <p>红色经典歌曲与音乐作品</p>
+                </div>
+                <div class="category-card" data-category="art">
+                    <h3>红色美术</h3>
+                    <p>油画、版画、雕塑等美术作品</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="classics-section" id="literature">
+        <div class="section-header">
+            <h2>红色文学</h2>
+            <p>记录革命历程的文学佳作</p>
+            <div class="header-line"></div>
+        </div>
+        <div class="classics-grid">
+            <div class="classic-card">
+                <div class="classic-header">
+                    <div class="classic-poster">
+                        <img src="images/classic/红岩.jpg" alt="红岩">
+                    </div>
+                    <div class="classic-title-wrap">
+                        <h3>红岩</h3>
+                        <div class="classic-meta">
+                            <span>罗广斌、杨益言</span>
+                            <span>1961年</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="classic-desc">描写解放战争时期，国民党反动派在重庆中美合作所疯狂屠杀共产党人的英勇事迹。塑造了江姐、许云峰等一批钢铁般的革命者形象。</p>
+                <div class="classic-quote">"竹签子是竹子做的，共产党员的意志是钢铁！"</div>
+            </div>
+
+            <div class="classic-card">
+                <div class="classic-header">
+                    <div class="classic-poster">
+                        <img src="images/classic/红日.jpg" alt="红日">
+                    </div>
+                    <div class="classic-title-wrap">
+                        <h3>红日</h3>
+                        <div class="classic-meta">
+                            <span>吴强</span>
+                            <span>1957年</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="classic-desc">以解放战争中的莱芜战役、孟良崮战役为背景，描写华东野战军与国民党军队的激烈战斗，塑造了沈振新、梁波等英雄形象。</p>
+                <div class="classic-quote">"在战斗中成长，在战斗中坚强"</div>
+            </div>
+
+            <div class="classic-card">
+                <div class="classic-header">
+                    <div class="classic-poster">
+                        <img src="images/classic/铁道游击队.jpg" alt="铁道游击队">
+                    </div>
+                    <div class="classic-title-wrap">
+                        <h3>铁道游击队</h3>
+                        <div class="classic-meta">
+                            <span>知侠</span>
+                            <span>1954年</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="classic-desc">描写抗日战争时期，鲁南铁路工人和农民在党的领导下，与日本侵略者展开游击战的英雄故事。塑造了刘洪、李正等抗日英雄形象。</p>
+                <div class="classic-quote">"爬上飞快的火车，像骑上奔驰的骏马"</div>
+            </div>
+
+            <div class="classic-card">
+                <div class="classic-header">
+                    <div class="classic-poster">
+                        <img src="images/classic/青春之歌.jpg" alt="青春之歌">
+                    </div>
+                    <div class="classic-title-wrap">
+                        <h3>青春之歌</h3>
+                        <div class="classic-meta">
+                            <span>杨沫</span>
+                            <span>1958年</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="classic-desc">描写女学生林道静从个人反抗到走向革命的人生历程，反映了从九一八事变到一二·九运动这一历史时期中国知识分子的成长道路。</p>
+                <div class="classic-quote">"一个人的命运是和她的时代紧密联系在一起的"</div>
+            </div>
+
+            <div class="classic-card">
+                <div class="classic-header">
+                    <div class="classic-poster">
+                        <img src="images/classic/可爱的中国.jpg" alt="可爱的中国">
+                    </div>
+                    <div class="classic-title-wrap">
+                        <h3>可爱的中国</h3>
+                        <div class="classic-meta">
+                            <span>方志敏</span>
+                            <span>1935年</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="classic-desc">方志敏烈士在狱中写下的不朽篇章，描绘了祖国的美丽山河，表达了对祖国的无限热爱和对革命胜利的坚定信念。</p>
+                <div class="classic-quote">"朋友，我相信，到那时，到处都是活跃跃的创造"</div>
+            </div>
+
+            <div class="classic-card">
+                <div class="classic-header">
+                    <div class="classic-poster">
+                        <img src="images/classic/林海雪原.jpg" alt="林海雪原">
+                    </div>
+                    <div class="classic-title-wrap">
+                        <h3>林海雪原</h3>
+                        <div class="classic-meta">
+                            <span>曲波</span>
+                            <span>1957年</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="classic-desc">描写解放战争时期，一支小分队在东北林海雪原与国民党残匪展开艰苦斗争的故事。塑造了杨子荣、少剑波等英雄形象。</p>
+                <div class="classic-quote">"越是艰险越向前"</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="classics-section film-section" id="film">
+        <div class="section-header">
+            <h2>红色影视</h2>
+            <p>光影中的红色记忆</p>
+            <div class="header-line"></div>
+        </div>
+        <div class="film-grid">
+            <div class="film-card">
+                <div class="film-header">
+                    <div class="film-poster">
+                        <img src="images/classic/觉醒年代.jpg" alt="觉醒年代">
+                    </div>
+                    <div class="film-title-wrap">
+                        <h3>觉醒年代</h3>
+                        <div class="film-meta">
+                            <span>导演：张永新</span>
+                            <span>41集</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="film-desc">以1915年《青年杂志》问世到1921年《新青年》成为中国共产党机关刊物为主线，展现从新文化运动、五四运动到中国共产党建立的历史进程。</p>
+                <div class="film-rating">⭐ 9.3分</div>
+            </div>
+
+            <div class="film-card">
+                <div class="film-header">
+                    <div class="film-poster">
+                        <img src="images/classic/长津湖.jpg" alt="长津湖">
+                    </div>
+                    <div class="film-title-wrap">
+                        <h3>长津湖</h3>
+                        <div class="film-meta">
+                            <span>导演：陈凯歌</span>
+                            <span>176分钟</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="film-desc">以抗美援朝战争第二次战役中的长津湖战役为背景，讲述中国人民志愿军在极寒严酷环境下，凭着钢铁意志和英勇无畏的战斗精神，扭转战场态势的故事。</p>
+                <div class="film-rating">⭐ 7.4分</div>
+            </div>
+
+            <div class="film-card">
+                <div class="film-header">
+                    <div class="film-poster">
+                        <img src="images/classic/我和我的祖国.jpg" alt="我和我的祖国">
+                    </div>
+                    <div class="film-title-wrap">
+                        <h3>我和我的祖国</h3>
+                        <div class="film-meta">
+                            <span>导演：陈凯歌等</span>
+                            <span>155分钟</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="film-desc">七位导演分别取材新中国成立70年以来，祖国经历的无数个历史性经典瞬间。讲述普通人与国家之间息息相关密不可分的动人故事。</p>
+                <div class="film-rating">⭐ 7.6分</div>
+            </div>
+
+            <div class="film-card">
+                <div class="film-header">
+                    <div class="film-poster">
+                        <img src="images/classic/破晓东方.jpg" alt="破晓东方">
+                    </div>
+                    <div class="film-title-wrap">
+                        <h3>破晓东方</h3>
+                        <div class="film-meta">
+                            <span>导演：高希希</span>
+                            <span>26集</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="film-desc">讲述上海解放后，在党中央的正确领导下，陈云等老一辈革命家带领上海人民在物资短缺、敌特破坏、物价飞涨等困境中建设人民城市的故事。</p>
+                <div class="film-rating">⭐ 7.8分</div>
+            </div>
+
+            <div class="film-card">
+                <div class="film-header">
+                    <div class="film-poster">
+                        <img src="images/classic/我们的河山.jpg" alt="我们的河山">
+                    </div>
+                    <div class="film-title-wrap">
+                        <h3>我们的河山</h3>
+                        <div class="film-meta">
+                            <span>导演：毛卫宁</span>
+                            <span>33集</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="film-desc">讲述抗日战争时期，北平城一群热血青年在民族危亡关头，投身革命洪流的故事，展现了革命先辈的家国情怀和理想信念。</p>
+                <div class="film-rating">⭐ 8.1分</div>
+            </div>
+
+            <div class="film-card">
+                <div class="film-header">
+                    <div class="film-poster">
+                        <img src="images/classic/跨过鸭绿江.jpg" alt="跨过鸭绿江">
+                    </div>
+                    <div class="film-title-wrap">
+                        <h3>跨过鸭绿江</h3>
+                        <div class="film-meta">
+                            <span>导演：董亚春</span>
+                            <span>40集</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="film-desc">以中国人民志愿军司令员兼政治委员彭德怀的视角讲述抗美援朝战争，全景式展现了中国人民志愿军赴朝作战的壮阔历史。</p>
+                <div class="film-rating">⭐ 8.5分</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="classics-section music-section" id="music">
+        <div class="section-header">
+            <h2>革命歌曲</h2>
+            <p>传唱百年的红色旋律</p>
+            <div class="header-line"></div>
+        </div>
+        <div class="music-grid">
+            <div class="music-card">
+                <div class="music-header">
+                    <div class="music-poster">
+                        <img src="images/classic/黄河大合唱.jpg" alt="黄河大合唱">
+                    </div>
+                    <div class="music-title-wrap">
+                        <h3>黄河大合唱</h3>
+                        <div class="music-meta">光未然词 / 冼星海曲</div>
+                    </div>
+                </div>
+                <p class="music-desc">1939年创作，以黄河为背景，热情歌颂中华民族源远流长的光荣历史和中国人民坚强不屈的斗争精神。</p>
+                <div class="music-lyrics">"风在吼，马在叫，黄河在咆哮！"</div>
+            </div>
+
+            <div class="music-card">
+                <div class="music-header">
+                    <div class="music-poster">
+                        <img src="images/classic/映山红.jpg" alt="映山红">
+                    </div>
+                    <div class="music-title-wrap">
+                        <h3>映山红</h3>
+                        <div class="music-meta">陆柱国词 / 傅庚辰曲</div>
+                    </div>
+                </div>
+                <p class="music-desc">1974年电影《闪闪的红星》插曲，深情地表达了人们对红军的热爱和对美好未来的憧憬。</p>
+                <div class="music-lyrics">"夜半三更哟盼天明，寒冬腊月哟盼春风"</div>
+            </div>
+
+            <div class="music-card">
+                <div class="music-header">
+                    <div class="music-poster">
+                        <img src="images/classic/十送红军.jpg" alt="十送红军">
+                    </div>
+                    <div class="music-title-wrap">
+                        <h3>十送红军</h3>
+                        <div class="music-meta">江西民歌 / 朱正本改编</div>
+                    </div>
+                </div>
+                <p class="music-desc">表达革命根据地人民对红军的深厚感情和对革命胜利的坚定信念，是长征歌曲的代表作。</p>
+                <div class="music-lyrics">"十送里格红军，介支个下了山"</div>
+            </div>
+
+            <div class="music-card">
+                <div class="music-header">
+                    <div class="music-poster">
+                        <img src="images/classic/歌唱祖国.jpg" alt="歌唱祖国">
+                    </div>
+                    <div class="music-title-wrap">
+                        <h3>歌唱祖国</h3>
+                        <div class="music-meta">王莘词曲</div>
+                    </div>
+                </div>
+                <p class="music-desc">1950年创作，表现了中华人民共和国朝气蓬勃、蒸蒸日上的新风貌，是爱国主义的经典歌曲。</p>
+                <div class="music-lyrics">"五星红旗迎风飘扬，胜利歌声多么响亮"</div>
+            </div>
+
+            <div class="music-card">
+                <div class="music-header">
+                    <div class="music-poster">
+                        <img src="images/classic/我的祖国.jpg" alt="我的祖国">
+                    </div>
+                    <div class="music-title-wrap">
+                        <h3>我的祖国</h3>
+                        <div class="music-meta">乔羽词 / 刘炽曲</div>
+                    </div>
+                </div>
+                <p class="music-desc">1956年电影《上甘岭》插曲，深情地赞美了祖国的大好河山，是歌唱祖国最经典的曲目之一。</p>
+                <div class="music-lyrics">"一条大河波浪宽，风吹稻花香两岸"</div>
+            </div>
+
+            <div class="music-card">
+                <div class="music-header">
+                    <div class="music-poster">
+                        <img src="images/classic/没有共产党就没有新中国.jpg" alt="没有共产党就没有新中国">
+                    </div>
+                    <div class="music-title-wrap">
+                        <h3>没有共产党就没有新中国</h3>
+                        <div class="music-meta">曹火星词曲</div>
+                    </div>
+                </div>
+                <p class="music-desc">1943年创作，表达了中国人民对中国共产党的拥护和对革命事业的坚定信念，是唱响党史的经典红歌。</p>
+                <div class="music-lyrics">"共产党，辛劳为民族，共产党他一心救中国"</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="classics-section art-section" id="art">
+        <div class="section-header">
+            <h2>红色美术</h2>
+            <p>画笔下的革命情怀</p>
+            <div class="header-line"></div>
+        </div>
+        <div class="art-grid">
+            <div class="art-card">
+                <div class="art-header">
+                    <div class="art-poster">
+                        <img src="images/classic/开国大典.jpg" alt="开国大典">
+                    </div>
+                    <div class="art-title-wrap">
+                        <h3>开国大典</h3>
+                        <div class="art-meta">
+                            <span>董希文</span>
+                            <span>1953年</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="art-desc">中国油画史上的里程碑之作，描绘了1949年10月1日毛泽东在天安门城楼上庄严宣告中华人民共和国成立的历史瞬间。</p>
+                <div class="art-value">中国美术馆藏</div>
+            </div>
+
+            <div class="art-card">
+                <div class="art-header">
+                    <div class="art-poster">
+                        <img src="images/classic/狼牙山五壮士.jpg" alt="狼牙山五壮士">
+                    </div>
+                    <div class="art-title-wrap">
+                        <h3>狼牙山五壮士</h3>
+                        <div class="art-meta">
+                            <span>詹建俊</span>
+                            <span>1959年</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="art-desc">描绘抗日战争时期，狼牙山五壮士英勇抗击日寇、毅然跳崖的壮烈场面，塑造了革命英雄主义的感人形象。</p>
+                <div class="art-value">中国国家博物馆藏</div>
+            </div>
+
+            <div class="art-card">
+                <div class="art-header">
+                    <div class="art-poster">
+                        <img src="images/classic/地道战.jpg" alt="地道战">
+                    </div>
+                    <div class="art-title-wrap">
+                        <h3>地道战</h3>
+                        <div class="art-meta">
+                            <span>罗工柳</span>
+                            <span>1951年</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="art-desc">描写抗日战争时期华北平原军民利用地道打击日本侵略者的壮观场面，构图新颖，富有强烈的战斗感。</p>
+                <div class="art-value">中国国家博物馆藏</div>
+            </div>
+
+            <div class="art-card">
+                <div class="art-header">
+                    <div class="art-poster">
+                        <img src="images/classic/父亲.jpg" alt="父亲">
+                    </div>
+                    <div class="art-title-wrap">
+                        <h3>父亲</h3>
+                        <div class="art-meta">
+                            <span>罗中立</span>
+                            <span>1980年</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="art-desc">改革开放时期的代表作品，描绘了一位饱经风霜的普通农民形象，被誉为中国当代美术史上最具震撼力的作品之一。</p>
+                <div class="art-value">中国美术馆藏</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="classics-quote-section">
+        <div class="quote-content">
+            <blockquote>"文艺是民族精神的火炬，是人民奋进的号角"</blockquote>
+            <p class="quote-author">— 习近平</p>
+        </div>
+    </section>
+
+    <section class="classics-cta">
+        <div class="cta-content">
+            <h2>传承红色文化 弘扬革命精神</h2>
+            <p>这些红色经典作品承载着中华民族的精神血脉，蕴含着丰富的革命文化内涵。让我们在品读经典中汲取力量，在传承精神中砥砺前行！</p>
+            <div class="cta-buttons">
+                <a href="spirit.html" class="cta-btn primary">学习精神谱系</a>
+                <a href="heroes.html" class="cta-btn secondary">致敬英雄人物</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-stars">★ ★ ★ ★ ★</div>
+        <p class="footer-tribute">铭记历史  致敬先烈  不忘初心  砥砺前行</p>
+        <p>红色记忆·百年征程 — 中国共产党百年辉煌历程数字化展示</p>
+        <p style="margin-top:8px;">本站内容仅供学习交流，部分图片来源于网络</p>
+    </footer>
+
+    <div class="back-to-top" id="backToTop" title="返回顶部"></div>
+
+    <script src="js/main.js"></script>
+    <script src="js/classics.js"></script>
+</body>
+</html>

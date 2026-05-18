@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>红色精神谱系馆 — 红色记忆·百年征程</title>
+    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/spirit.css">
+</head>
+<body>
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-content">
+            <div class="loader-star">★</div>
+            <div class="loader-text">红色精神 · 加载中</div>
+        </div>
+    </div>
+
+    <div class="particles" id="particles"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand">
+                <div class="emblem">
+                    <svg viewBox="0 0 40 40" fill="none">
+                        <circle cx="20" cy="20" r="18" stroke="#FFD700" stroke-width="1.5" fill="none"/>
+                        <path d="M20 8 L22 16 L30 16 L24 21 L26 29 L20 24 L14 29 L16 21 L10 16 L18 16 Z" fill="#FFD700"/>
+                    </svg>
+                </div>
+                <span>红色记忆·百年征程</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li class="nav-dropdown">
+                    <a href="index.html" class="nav-dropbtn">百年征程</a>
+                    <div class="nav-dropdown-content">
+                        <a href="index.html#era1">开天辟地</a>
+                        <a href="index.html#era2">改天换地</a>
+                        <a href="index.html#era3">翻天覆地</a>
+                        <a href="index.html#era4">惊天动地</a>
+                        <a href="index.html#milestones">辉煌成就</a>
+                    </div>
+                </li>
+                <li><a href="spirit.html" class="active">精神谱系</a></li>
+                <li><a href="heroes.html">英雄人物</a></li>
+                <li><a href="classics.html">经典作品</a></li>
+            </ul>
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="spirit-hero">
+        <div class="spirit-hero-content">
+            <div class="spirit-emblem">
+                <svg width="80" height="80" viewBox="0 0 60 60" fill="none">
+                    <path d="M30 4 L34 22 L52 22 L38 33 L43 51 L30 40 L17 51 L22 33 L8 22 L26 22 Z" fill="#FFD700" stroke="#B8860B" stroke-width="0.5"/>
+                </svg>
+            </div>
+            <h1>中国共产党人精神谱系</h1>
+            <p class="spirit-subtitle">传承红色基因 赓续红色血脉</p>
+            <div class="spirit-divider"></div>
+            <p class="spirit-desc">一百年来，中国共产党在革命、建设、改革各历史时期，培育形成了一系列伟大精神，构建起中国共产党人的精神谱系。这些精神跨越时空、历久弥新，是党和国家的宝贵精神财富。</p>
+        </div>
+        <div class="scroll-hint">
+            <span>向下探索</span>
+            <div class="arrow"></div>
+        </div>
+    </section>
+
+    <section class="spirit-intro">
+        <div class="container">
+            <div class="intro-cards">
+                <div class="intro-card">
+                    <div class="intro-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 2L14.5 9H22L16 13.5L18 21L12 16.5L6 21L8 13.5L2 9H9.5L12 2Z"/></svg>
+                    </div>
+                    <h3>革命精神</h3>
+                    <p>新民主主义革命时期形成的伟大精神，包括井冈山精神、长征精神、延安精神等。</p>
+                </div>
+                <div class="intro-card">
+                    <div class="intro-icon">
+                        <svg viewBox="0 0 24 24"><path d="M19 3H5C3.9 3 3 3.9 3 5V19C3 20.1 3.9 21 5 21H19C20.1 21 21 20.1 21 19V5C21 3.9 20.1 3 19 3ZM9 17H7V10H9V17ZM13 17H11V7H13V17ZM17 17H15V13H17V17Z"/></svg>
+                    </div>
+                    <h3>建设精神</h3>
+                    <p>社会主义革命和建设时期形成的伟大精神，包括抗美援朝精神、两弹一星精神等。</p>
+                </div>
+                <div class="intro-card">
+                    <div class="intro-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                    </div>
+                    <h3>改革精神</h3>
+                    <p>改革开放和社会主义现代化建设新时期形成的伟大精神，包括特区精神、载人航天精神等。</p>
+                </div>
+                <div class="intro-card">
+                    <div class="intro-icon">
+                        <svg viewBox="0 0 24 24"><path d="M19 1L17.74 2.26L20.74 5.26L22 4L19 1ZM11.5 3.5L6 9H9L4 14L5.5 15.5L11 10V13H14L9.5 17.5L11 19L16 14L14.5 12.5L20 18L22 16L11.5 5.5L11.5 3.5ZM1.5 19.5L6 15H3L1.5 19.5Z"/></svg>
+                    </div>
+                    <h3>新时代精神</h3>
+                    <p>中国特色社会主义新时代形成的伟大精神，包括脱贫攻坚精神、科学家精神等。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="spirit-section" id="revolution">
+        <div class="section-header">
+            <h2>革命精神 <span>新民主主义革命时期</span></h2>
+            <div class="header-line"></div>
+        </div>
+        <div class="spirit-grid">
+            <div class="spirit-card">
+                <div class="spirit-header">
+                    <div class="spirit-icon">
+                        <div class="spirit-icon-inner"></div>
+                    </div>
+                    <div class="spirit-title-wrap">
+                        <h3>井冈山精神</h3>
+                        <span class="spirit-period">1927-1930</span>
+                    </div>
+                </div>
+                <div class="spirit-content">
+                    <p class="spirit-core"><strong>核心要义：</strong>坚定执着追理想、实事求是闯新路、艰苦奋斗攻难关、依靠群众求胜利</p>
+                    <p class="spirit-detail">1927年10月，毛泽东率秋收起义部队上井冈山，创建了中国第一个农村革命根据地，开辟了农村包围城市、武装夺取政权的正确道路。</p>
+                    <div class="spirit-quote">星星之火，可以燎原</div>
+                </div>
+            </div>
+
+            <div class="spirit-card">
+                <div class="spirit-header">
+                    <div class="spirit-icon">
+                        <div class="spirit-icon-inner"></div>
+                    </div>
+                    <div class="spirit-title-wrap">
+                        <h3>长征精神</h3>
+                        <span class="spirit-period">1934-1936</span>
+                    </div>
+                </div>
+                <div class="spirit-content">
+                    <p class="spirit-core"><strong>核心要义：</strong>把全国人民和中华民族的根本利益看得高于一切，坚定革命的理想和信念</p>
+                    <p class="spirit-detail">长征是人类历史上的伟大壮举，红一方面军行程约二万五千里，历经千辛万苦，胜利到达陕北。</p>
+                    <div class="spirit-quote">红军不怕远征难，万水千山只等闲</div>
+                </div>
+            </div>
+
+            <div class="spirit-card">
+                <div class="spirit-header">
+                    <div class="spirit-icon">
+                        <div class="spirit-icon-inner"></div>
+                    </div>
+                    <div class="spirit-title-wrap">
+                        <h3>延安精神</h3>
+                        <span class="spirit-period">1935-1948</span>
+                    </div>
+                </div>
+                <div class="spirit-content">
+                    <p class="spirit-core"><strong>核心要义：</strong>坚定正确的政治方向，解放思想、实事求是的思想路线，全心全意为人民服务</p>
+                    <p class="spirit-detail">延安是革命的圣地，党中央在延安十三年，培育了伟大的延安精神。</p>
+                    <div class="spirit-quote">自己动手，丰衣足食</div>
+                </div>
+            </div>
+
+            <div class="spirit-card">
+                <div class="spirit-header">
+                    <div class="spirit-icon">
+                        <div class="spirit-icon-inner"></div>
+                    </div>
+                    <div class="spirit-title-wrap">
+                        <h3>西柏坡精神</h3>
+                        <span class="spirit-period">1948-1949</span>
+                    </div>
+                </div>
+                <div class="spirit-content">
+                    <p class="spirit-core"><strong>核心要义：</strong>谦虚谨慎、艰苦奋斗的精神状态；敢于斗争、敢于胜利的进取精神</p>
+                    <p class="spirit-detail">西柏坡是党中央最后一个农村指挥所，在这里指挥了辽沈、淮海、平津三大战役。</p>
+                    <div class="spirit-quote">两个务必：务必继续保持谦虚、谨慎、不骄、不躁的作风</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="spirit-section construction" id="construction">
+        <div class="section-header">
+            <h2>建设精神 <span>社会主义革命和建设时期</span></h2>
+            <div class="header-line"></div>
+        </div>
+        <div class="spirit-grid">
+            <div class="spirit-card">
+                <div class="spirit-header">
+                    <div class="spirit-icon">
+                        <div class="spirit-icon-inner"></div>
+                    </div>
+                    <div class="spirit-title-wrap">
+                        <h3>抗美援朝精神</h3>
+                        <span class="spirit-period">1950-1953</span>
+                    </div>
+                </div>
+                <div class="spirit-content">
+                    <p class="spirit-core"><strong>核心要义：</strong>祖国和人民利益高于一切、为了祖国和民族的尊严而奋不顾身的爱国主义精神</p>
+                    <p class="spirit-detail">中国人民志愿军雄赳赳、气昂昂跨过鸭绿江，在极其艰苦的条件下，打出了军威国威。</p>
+                    <div class="spirit-quote">打得一拳开，免得百拳来</div>
+                </div>
+            </div>
+
+            <div class="spirit-card">
+                <div class="spirit-header">
+                    <div class="spirit-icon">
+                        <div class="spirit-icon-inner"></div>
+                    </div>
+                    <div class="spirit-title-wrap">
+                        <h3>两弹一星精神</h3>
+                        <span class="spirit-period">1955-1970</span>
+                    </div>
+                </div>
+                <div class="spirit-content">
+                    <p class="spirit-core"><strong>核心要义：</strong>热爱祖国、无私奉献，自力更生、艰苦奋斗，大力协同、勇于登攀</p>
+                    <p class="spirit-detail">邓稼先、钱学森等老一辈科学家隐姓埋名，在极其艰苦的条件下研制成功原子弹、氢弹。</p>
+                    <div class="spirit-quote">干惊天动地事，做隐姓埋名人</div>
+                </div>
+            </div>
+
+            <div class="spirit-card">
+                <div class="spirit-header">
+                    <div class="spirit-icon">
+                        <div class="spirit-icon-inner"></div>
+                    </div>
+                    <div class="spirit-title-wrap">
+                        <h3>大庆精神</h3>
+                        <span class="spirit-period">1959-现在</span>
+                    </div>
+                </div>
+                <div class="spirit-content">
+                    <p class="spirit-core"><strong>核心要义：</strong>为国争光、为民族争气的爱国主义精神；独立自主、自力更生的艰苦创业精神</p>
+                    <p class="spirit-detail">以王进喜为代表的大庆石油工人，在极其艰苦的条件下开发了大庆油田。</p>
+                    <div class="spirit-quote">有条件要上，没有条件创造条件也要上</div>
+                </div>
+            </div>
+
+            <div class="spirit-card">
+                <div class="spirit-header">
+                    <div class="spirit-icon">
+                        <div class="spirit-icon-inner"></div>
+                    </div>
+                    <div class="spirit-title-wrap">
+                        <h3>雷锋精神</h3>
+                        <span class="spirit-period">1963-至今</span>
+                    </div>
+                </div>
+                <div class="spirit-content">
+                    <p class="spirit-core"><strong>核心要义：</strong>热爱党、热爱祖国、热爱社会主义的崇高理想和坚定信念</p>
+                    <p class="spirit-detail">雷锋同志把有限的生命投入到无限的为人民服务之中去，在平凡的岗位上做出了不平凡的业绩。</p>
+                    <div class="spirit-quote">把有限的生命投入到无限的为人民服务之中去</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="spirit-section reform" id="reform">
+        <div class="section-header">
+            <h2>改革精神 <span>改革开放和社会主义现代化建设新时期</span></h2>
+            <div class="header-line"></div>
+        </div>
+        <div class="spirit-grid">
+            <div class="spirit-card">
+                <div class="spirit-header">
+                    <div class="spirit-icon">
+                        <div class="spirit-icon-inner"></div>
+                    </div>
+                    <div class="spirit-title-wrap">
+                        <h3>改革开放精神</h3>
+                        <span class="spirit-period">1978-至今</span>
+                    </div>
+                </div>
+                <div class="spirit-content">
+                    <p class="spirit-core"><strong>核心要义：</strong>敢闯敢试、敢为人先的创新精神；埋头苦干、真抓实干的务实精神</p>
+                    <p class="spirit-detail">1978年党的十一届三中全会开启了改革开放的历史新时期。</p>
+                    <div class="spirit-quote">发展是硬道理</div>
+                </div>
+            </div>
+
+            <div class="spirit-card">
+                <div class="spirit-header">
+                    <div class="spirit-icon">
+                        <div class="spirit-icon-inner"></div>
+                    </div>
+                    <div class="spirit-title-wrap">
+                        <h3>特区精神</h3>
+                        <span class="spirit-period">1980-至今</span>
+                    </div>
+                </div>
+                <div class="spirit-content">
+                    <p class="spirit-core"><strong>核心要义：</strong>敢闯敢试、敢为人先的改革精神；海纳百川、兼容并蓄的开放精神</p>
+                    <p class="spirit-detail">深圳、珠海、汕头、厦门经济特区的设立，开启了改革开放的历史篇章。</p>
+                    <div class="spirit-quote">时间就是金钱，效率就是生命</div>
+                </div>
+            </div>
+
+            <div class="spirit-card">
+                <div class="spirit-header">
+                    <div class="spirit-icon">
+                        <div class="spirit-icon-inner"></div>
+                    </div>
+                    <div class="spirit-title-wrap">
+                        <h3>载人航天精神</h3>
+                        <span class="spirit-period">2003-至今</span>
+                    </div>
+                </div>
+                <div class="spirit-content">
+                    <p class="spirit-core"><strong>核心要义：</strong>特别能吃苦、特别能战斗、特别能攻关、特别能奉献</p>
+                    <p class="spirit-detail">从神舟五号首次载人飞行到空间站时代，中国航天人勇攀高峰、敢为人先。</p>
+                    <div class="spirit-quote">探索浩瀚宇宙，发展航天事业，建设航天强国</div>
+                </div>
+            </div>
+
+            <div class="spirit-card">
+                <div class="spirit-header">
+                    <div class="spirit-icon">
+                        <div class="spirit-icon-inner"></div>
+                    </div>
+                    <div class="spirit-title-wrap">
+                        <h3>抗震救灾精神</h3>
+                        <span class="spirit-period">2008-至今</span>
+                    </div>
+                </div>
+                <div class="spirit-content">
+                    <p class="spirit-core"><strong>核心要义：</strong>万众一心、众志成城，不畏艰险、百折不挠，以人为本、尊重科学</p>
+                    <p class="spirit-detail">在汶川地震、玉树地震等重大自然灾害面前，全国人民团结一心。</p>
+                    <div class="spirit-quote">任何困难都难不倒英雄的中国人民</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="spirit-section newera" id="newera">
+        <div class="section-header">
+            <h2>新时代精神 <span>中国特色社会主义新时代</span></h2>
+            <div class="header-line"></div>
+        </div>
+        <div class="spirit-grid">
+            <div class="spirit-card">
+                <div class="spirit-header">
+                    <div class="spirit-icon">
+                        <div class="spirit-icon-inner"></div>
+                    </div>
+                    <div class="spirit-title-wrap">
+                        <h3>脱贫攻坚精神</h3>
+                        <span class="spirit-period">2012-2021</span>
+                    </div>
+                </div>
+                <div class="spirit-content">
+                    <p class="spirit-core"><strong>核心要义：</strong>上下同心、尽锐出战、精准务实、开拓创新、攻坚克难、不负人民</p>
+                    <p class="spirit-detail">现行标准下9899万农村贫困人口全部脱贫，历史性地解决了绝对贫困问题。</p>
+                    <div class="spirit-quote">脱贫路上一个都不能少</div>
+                </div>
+            </div>
+
+            <div class="spirit-card">
+                <div class="spirit-header">
+                    <div class="spirit-icon">
+                        <div class="spirit-icon-inner"></div>
+                    </div>
+                    <div class="spirit-title-wrap">
+                        <h3>科学家精神</h3>
+                        <span class="spirit-period">2019-至今</span>
+                    </div>
+                </div>
+                <div class="spirit-content">
+                    <p class="spirit-core"><strong>核心要义：</strong>胸怀祖国、服务人民的爱国精神；勇攀高峰、敢为人先的创新精神</p>
+                    <p class="spirit-detail">一代又一代科学家心系祖国和人民，不畏艰难，无私奉献。</p>
+                    <div class="spirit-quote">科学无国界，科学家有祖国</div>
+                </div>
+            </div>
+
+            <div class="spirit-card">
+                <div class="spirit-header">
+                    <div class="spirit-icon">
+                        <div class="spirit-icon-inner"></div>
+                    </div>
+                    <div class="spirit-title-wrap">
+                        <h3>伟大抗疫精神</h3>
+                        <span class="spirit-period">2020-至今</span>
+                    </div>
+                </div>
+                <div class="spirit-content">
+                    <p class="spirit-core"><strong>核心要义：</strong>生命至上、举国同心、舍生忘死、尊重科学、命运与共</p>
+                    <p class="spirit-detail">面对突如其来的新冠肺炎疫情，中国人民风雨同舟、众志成城。</p>
+                    <div class="spirit-quote">人民至上、生命至上</div>
+                </div>
+            </div>
+
+            <div class="spirit-card">
+                <div class="spirit-header">
+                    <div class="spirit-icon">
+                        <div class="spirit-icon-inner"></div>
+                    </div>
+                    <div class="spirit-title-wrap">
+                        <h3>教育家精神</h3>
+                        <span class="spirit-period">2023-至今</span>
+                    </div>
+                </div>
+                <div class="spirit-content">
+                    <p class="spirit-core"><strong>核心要义：</strong>心有大我、至诚报国的理想信念；言为士则、行为世范的道德情操</p>
+                    <p class="spirit-detail">广大教师牢记为党育人、为国育才的初心使命。</p>
+                    <div class="spirit-quote">躬耕教坛，强国有我</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="spirit-cta">
+        <div class="cta-content">
+            <h2>传承红色基因 赓续红色血脉</h2>
+            <p>伟大的精神跨越时空，历久弥新。让我们在新时代继续发扬光大这些宝贵精神财富，为实现中华民族伟大复兴的中国梦而不懈奋斗！</p>
+            <div class="cta-buttons">
+                <a href="heroes.html" class="cta-btn primary">走进英雄人物</a>
+                <a href="classics.html" class="cta-btn secondary">品读红色经典</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-stars">★ ★ ★ ★ ★</div>
+        <p class="footer-tribute">铭记历史  致敬先烈  不忘初心  砥砺前行</p>
+        <p>红色记忆·百年征程 — 中国共产党百年辉煌历程数字化展示</p>
+        <p style="margin-top:8px;">本站内容仅供学习交流，部分图片来源于网络</p>
+    </footer>
+
+    <div class="back-to-top" id="backToTop" title="返回顶部"></div>
+
+    <script src="js/main.js"></script>
+    <script src="js/spirit.js"></script>
+</body>
+</html>

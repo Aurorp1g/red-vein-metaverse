@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英雄人物谱 — 红色记忆·百年征程</title>
+    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/heroes.css">
+</head>
+<body>
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-content">
+            <div class="loader-star">★</div>
+            <div class="loader-text">英雄人物 · 加载中</div>
+        </div>
+    </div>
+
+    <div class="particles" id="particles"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand">
+                <div class="emblem">
+                    <svg viewBox="0 0 40 40" fill="none">
+                        <circle cx="20" cy="20" r="18" stroke="#FFD700" stroke-width="1.5" fill="none"/>
+                        <path d="M20 8 L22 16 L30 16 L24 21 L26 29 L20 24 L14 29 L16 21 L10 16 L18 16 Z" fill="#FFD700"/>
+                    </svg>
+                </div>
+                <span>红色记忆·百年征程</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li class="nav-dropdown">
+                    <a href="index.html" class="nav-dropbtn">百年征程</a>
+                    <div class="nav-dropdown-content">
+                        <a href="index.html#era1">开天辟地</a>
+                        <a href="index.html#era2">改天换地</a>
+                        <a href="index.html#era3">翻天覆地</a>
+                        <a href="index.html#era4">惊天动地</a>
+                        <a href="index.html#milestones">辉煌成就</a>
+                    </div>
+                </li>
+                <li><a href="spirit.html">精神谱系</a></li>
+                <li><a href="heroes.html" class="active">英雄人物</a></li>
+                <li><a href="classics.html">经典作品</a></li>
+            </ul>
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="heroes-hero">
+        <div class="heroes-hero-content">
+            <div class="heroes-emblem">
+                <svg width="80" height="80" viewBox="0 0 60 60" fill="none">
+                    <path d="M30 4 L34 22 L52 22 L38 33 L43 51 L30 40 L17 51 L22 33 L8 22 L26 22 Z" fill="#FFD700" stroke="#B8860B" stroke-width="0.5"/>
+                </svg>
+            </div>
+            <h1>英雄人物谱</h1>
+            <p class="heroes-subtitle">缅怀先烈 致敬英雄</p>
+            <div class="heroes-divider"></div>
+            <p class="heroes-desc">一百年来，无数革命先烈、民族英雄、人民楷模，为了民族独立、人民解放、国家富强，抛头颅、洒热血，用生命和鲜血铸就了共和国的根基。</p>
+        </div>
+        <div class="scroll-hint">
+            <span>向下浏览</span>
+            <div class="arrow"></div>
+        </div>
+    </section>
+
+    <section class="heroes-tabs-section">
+        <div class="container">
+            <div class="heroes-tabs">
+                <button class="hero-tab active" data-tab="revolutionaries">革命先烈</button>
+                <button class="hero-tab" data-tab="pioneers">建设先锋</button>
+                <button class="hero-tab" data-tab="models">时代楷模</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="heroes-content" id="revolutionaries">
+        <div class="container">
+            <div class="hero-category-header">
+                <h2>革命先烈</h2>
+                <p>为了民族独立和人民解放而英勇牺牲的革命先烈</p>
+            </div>
+            <div class="heroes-grid">
+                <div class="hero-card">
+                    <div class="hero-card-header">
+                        <div class="hero-portrait" style="background: linear-gradient(135deg, #8B0000, #C41E3A);">
+                            <img class="hero-avatar" src="images/people/李大钊.jpg" alt="李大钊">
+                        </div>
+                        <div class="hero-title-wrap">
+                            <h3>李大钊</h3>
+                            <span class="hero-years">1889-1927</span>
+                        </div>
+                    </div>
+                    <p class="hero-title">中国共产主义先驱、中国共产党主要创始人之一</p>
+                    <div class="hero-quote">"试看将来的环球，必是赤旗的世界！"</div>
+                    <p class="hero-desc">他是中国最早的马克思主义传播者，中国共产党的主要创始人之一。1927年被奉系军阀张作霖逮捕后英勇就义，年仅38岁。</p>
+                </div>
+
+                <div class="hero-card">
+                    <div class="hero-card-header">
+                        <div class="hero-portrait" style="background: linear-gradient(135deg, #B8860B, #FFD700);">
+                            <img class="hero-avatar" src="images/people/夏明翰.jpg" alt="夏明翰">
+                        </div>
+                        <div class="hero-title-wrap">
+                            <h3>夏明翰</h3>
+                            <span class="hero-years">1900-1928</span>
+                        </div>
+                    </div>
+                    <p class="hero-title">无产阶级革命家、革命烈士</p>
+                    <div class="hero-quote">"砍头不要紧，只要主义真。杀了夏明翰，还有后来人！"</div>
+                    <p class="hero-desc">1928年，由于叛徒出卖，夏明翰在武汉被捕。临刑前，他挥笔写下了这首气壮山河的就义诗，随后英勇就义。</p>
+                </div>
+
+                <div class="hero-card">
+                    <div class="hero-card-header">
+                        <div class="hero-portrait" style="background: linear-gradient(135deg, #DC143C, #FF6347);">
+                            <img class="hero-avatar" src="images/people/赵一曼.jpg" alt="赵一曼">
+                        </div>
+                        <div class="hero-title-wrap">
+                            <h3>赵一曼</h3>
+                            <span class="hero-years">1905-1936</span>
+                        </div>
+                    </div>
+                    <p class="hero-title">抗日民族英雄、女英雄</p>
+                    <div class="hero-quote">"未惜头颅新故国，甘将热血沃中华"</div>
+                    <p class="hero-desc">东北抗日联军第三军二团政治委员。在与日寇斗争中被俘，受尽酷刑仍坚贞不屈。临刑前给儿子留下遗书，后英勇就义。</p>
+                </div>
+
+                <div class="hero-card">
+                    <div class="hero-card-header">
+                        <div class="hero-portrait" style="background: linear-gradient(135deg, #800020, #C41E3A);">
+                            <img class="hero-avatar" src="images/people/江竹筠.jpg" alt="江竹筠">
+                        </div>
+                        <div class="hero-title-wrap">
+                            <h3>江竹筠（江姐）</h3>
+                            <span class="hero-years">1920-1949</span>
+                        </div>
+                    </div>
+                    <p class="hero-title">中国共产党地下工作者、革命烈士</p>
+                    <div class="hero-quote">"竹签子是竹子做的，共产党员的意志是钢铁！"</div>
+                    <p class="hero-desc">中共川东地委委员兼下川东地委联络员。1948年被捕后，受尽酷刑仍保守党的秘密。1949年重庆解放前夕英勇就义，年仅29岁。</p>
+                </div>
+
+                <div class="hero-card">
+                    <div class="hero-card-header">
+                        <div class="hero-portrait" style="background: linear-gradient(135deg, #2F4F4F, #556B2F);">
+                            <img class="hero-avatar" src="images/people/方志敏.jpg" alt="方志敏">
+                        </div>
+                        <div class="hero-title-wrap">
+                            <h3>方志敏</h3>
+                            <span class="hero-years">1899-1935</span>
+                        </div>
+                    </div>
+                    <p class="hero-title">无产阶级革命家、军事家</p>
+                    <div class="hero-quote">"敌人只能砍下我们的头颅，决不能动摇我们的信仰！"</div>
+                    <p class="hero-desc">赣东北省和闽浙赣省苏维埃政府主席，红十军政治委员。1935年在北上抗日途中被俘，在狱中写下了《可爱的中国》等不朽篇章。</p>
+                </div>
+
+                <div class="hero-card">
+                    <div class="hero-card-header">
+                        <div class="hero-portrait" style="background: linear-gradient(135deg, #8B0000, #B22222);">
+                            <img class="hero-avatar" src="images/people/董存瑞.jpg" alt="董存瑞">
+                        </div>
+                        <div class="hero-title-wrap">
+                            <h3>董存瑞</h3>
+                            <span class="hero-years">1929-1948</span>
+                        </div>
+                    </div>
+                    <p class="hero-title">全国著名战斗英雄、模范班长</p>
+                    <div class="hero-quote">"为了新中国，冲啊！"</div>
+                    <p class="hero-desc">1948年5月25日，在解放隆化的战斗中，为炸毁敌人暗堡，他左手托起炸药包，右手拉燃导火索，高呼口号，舍身炸毁碉堡，牺牲时年仅19岁。</p>
+                </div>
+
+                <div class="hero-card">
+                    <div class="hero-card-header">
+                        <div class="hero-portrait" style="background: linear-gradient(135deg, #483D8B, #6A5ACD);">
+                            <img class="hero-avatar" src="images/people/刘胡兰.jpg" alt="刘胡兰">
+                        </div>
+                        <div class="hero-title-wrap">
+                            <h3>刘胡兰</h3>
+                            <span class="hero-years">1932-1947</span>
+                        </div>
+                    </div>
+                    <p class="hero-title">革命烈士、少年英雄</p>
+                    <div class="hero-quote">"怕死不当共产党！"</div>
+                    <p class="hero-desc">15岁被吸收为中共预备党员。1947年1月12日，阎锡山军队突袭云周西村，因叛徒出卖被捕。在敌人威胁面前，她坚贞不屈，从容就义。</p>
+                </div>
+
+                <div class="hero-card">
+                    <div class="hero-card-header">
+                        <div class="hero-portrait" style="background: linear-gradient(135deg, #006400, #228B22);">
+                            <img class="hero-avatar" src="images/people/黄继光.jpg" alt="黄继光">
+                        </div>
+                        <div class="hero-title-wrap">
+                            <h3>黄继光</h3>
+                            <span class="hero-years">1931-1952</span>
+                        </div>
+                    </div>
+                    <p class="hero-title">中国人民志愿军特级英雄</p>
+                    <div class="hero-quote">"完成任务，不立功不下战场！"</div>
+                    <p class="hero-desc">1952年10月20日，在上甘岭战役中，他挺身而出，用胸膛堵住敌人正在喷射的机枪眼，壮烈牺牲。被追授"特级英雄"称号。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="heroes-content hidden" id="pioneers">
+        <div class="container">
+            <div class="hero-category-header">
+                <h2>建设先锋</h2>
+                <p>为社会主义建设事业作出卓越贡献的英雄模范</p>
+            </div>
+            <div class="heroes-grid">
+                <div class="hero-card">
+                    <div class="hero-card-header">
+                        <div class="hero-portrait" style="background: linear-gradient(135deg, #CD853F, #DEB887);">
+                            <img class="hero-avatar" src="images/people/焦裕禄.jpg" alt="焦裕禄">
+                        </div>
+                        <div class="hero-title-wrap">
+                            <h3>焦裕禄</h3>
+                            <span class="hero-years">1922-1964</span>
+                        </div>
+                    </div>
+                    <p class="hero-title">党的好干部、人民的好公仆</p>
+                    <div class="hero-quote">"拼上老命大干一场，决心改变兰考面貌"</div>
+                    <p class="hero-desc">1962年任兰考县委书记时，带领全县人民治理风沙、内涝、盐碱。他身患肝癌，仍坚持工作，直到生命最后一刻。</p>
+                </div>
+
+                <div class="hero-card">
+                    <div class="hero-card-header">
+                        <div class="hero-portrait" style="background: linear-gradient(135deg, #4169E1, #6495ED);">
+                            <img class="hero-avatar" src="images/people/雷锋.jpg" alt="雷锋">
+                        </div>
+                        <div class="hero-title-wrap">
+                            <h3>雷锋</h3>
+                            <span class="hero-years">1940-1962</span>
+                        </div>
+                    </div>
+                    <p class="hero-title">全心全意为人民服务的楷模</p>
+                    <div class="hero-quote">"把有限的生命投入到无限的为人民服务之中去"</div>
+                    <p class="hero-desc">沈阳军区工程兵某部汽车连战士。他出差一千里，好事做了一火车。1962年因公殉职，年仅22岁。</p>
+                </div>
+
+                <div class="hero-card">
+                    <div class="hero-card-header">
+                        <div class="hero-portrait" style="background: linear-gradient(135deg, #8B4513, #A0522D);">
+                            <img class="hero-avatar" src="images/people/王进喜.jpg" alt="王进喜">
+                        </div>
+                        <div class="hero-title-wrap">
+                            <h3>王进喜</h3>
+                            <span class="hero-years">1923-1970</span>
+                        </div>
+                    </div>
+                    <p class="hero-title">新中国石油工业的脊梁</p>
+                    <div class="hero-quote">"有条件要上，没有条件创造条件也要上"</div>
+                    <p class="hero-desc">大庆油田1205钻井队队长，人称"铁人"。他带领队伍以"人拉肩扛"的方式运钻机，创造了当时的世界钻井纪录。</p>
+                </div>
+
+                <div class="hero-card">
+                    <div class="hero-card-header">
+                        <div class="hero-portrait" style="background: linear-gradient(135deg, #556B2F, #6B8E23);">
+                            <img class="hero-avatar" src="images/people/邓稼先.jpg" alt="邓稼先">
+                        </div>
+                        <div class="hero-title-wrap">
+                            <h3>邓稼先</h3>
+                            <span class="hero-years">1924-1986</span>
+                        </div>
+                    </div>
+                    <p class="hero-title">中国核武器研制工作的奠基人</p>
+                    <div class="hero-quote">"干惊天动地事，做隐姓埋名人"</div>
+                    <p class="hero-desc">中国科学院院士，两弹元勋。从原子弹到氢弹，他隐姓埋名28年，为我国核武器研制事业作出了卓越贡献。</p>
+                </div>
+
+                <div class="hero-card">
+                    <div class="hero-card-header">
+                        <div class="hero-portrait" style="background: linear-gradient(135deg, #4682B4, #5F9EA0);">
+                            <img class="hero-avatar" src="images/people/钱学森.jpg" alt="钱学森">
+                        </div>
+                        <div class="hero-title-wrap">
+                            <h3>钱学森</h3>
+                            <span class="hero-years">1911-2009</span>
+                        </div>
+                    </div>
+                    <p class="hero-title">中国航天之父、中国航天科技先驱</p>
+                    <div class="hero-quote">"我的事业在中国，我的成就在中国，我的归宿在中国"</div>
+                    <p class="hero-desc">世界著名的科学家，中国载人航天奠基人。他冲破重重阻挠回到祖国，为中国火箭、导弹和航天事业的发展作出了巨大贡献。</p>
+                </div>
+
+                <div class="hero-card">
+                    <div class="hero-card-header">
+                        <div class="hero-portrait" style="background: linear-gradient(135deg, #2E8B57, #3CB371);">
+                            <img class="hero-avatar" src="images/people/袁隆平.jpg" alt="袁隆平">
+                        </div>
+                        <div class="hero-title-wrap">
+                            <h3>袁隆平</h3>
+                            <span class="hero-years">1930-2021</span>
+                        </div>
+                    </div>
+                    <p class="hero-title">杂交水稻之父、中国工程院院士</p>
+                    <div class="hero-quote">"我毕生的追求就是让所有人远离饥饿"</div>
+                    <p class="hero-desc">他致力于杂交水稻技术的研究、应用与推广，发明了"三系法"籼型杂交水稻，为解决中国乃至世界的粮食问题作出了卓越贡献。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="heroes-content hidden" id="models">
+        <div class="container">
+            <div class="hero-category-header">
+                <h2>时代楷模</h2>
+                <p>新时代的英雄模范和时代先锋</p>
+            </div>
+            <div class="heroes-grid">
+                <div class="hero-card">
+                    <div class="hero-card-header">
+                        <div class="hero-portrait" style="background: linear-gradient(135deg, #CD5C5C, #F08080);">
+                            <img class="hero-avatar" src="images/people/钟南山.jpg" alt="钟南山">
+                        </div>
+                        <div class="hero-title-wrap">
+                            <h3>钟南山</h3>
+                            <span class="hero-years">1936-至今</span>
+                        </div>
+                    </div>
+                    <p class="hero-title">中国工程院院士、抗疫英雄</p>
+                    <div class="hero-quote">"把最危重的病人往我们医院送"</div>
+                    <p class="hero-desc">2003年抗击SARS和2020年抗击新冠疫情的领军人物。他敢医敢言，提出"人传人"论断，为疫情防控作出了重大贡献。</p>
+                </div>
+
+                <div class="hero-card">
+                    <div class="hero-card-header">
+                        <div class="hero-portrait" style="background: linear-gradient(135deg, #9370DB, #BA55D3);">
+                            <img class="hero-avatar" src="images/people/张桂梅.jpg" alt="张桂梅">
+                        </div>
+                        <div class="hero-title-wrap">
+                            <h3>张桂梅</h3>
+                            <span class="hero-years">1957-至今</span>
+                        </div>
+                    </div>
+                    <p class="hero-title">全国优秀共产党员、时代楷模</p>
+                    <div class="hero-quote">"只要还有一口气，我就要站在讲台上"</div>
+                    <p class="hero-desc">云南省丽江华坪女子高级中学校长。她坚守贫困地区教育一线40多年，帮助近2000名贫困山区女孩走出大山读书。</p>
+                </div>
+
+                <div class="hero-card">
+                    <div class="hero-card-header">
+                        <div class="hero-portrait" style="background: linear-gradient(135deg, #20B2AA, #48D1CC);">
+                            <img class="hero-avatar" src="images/people/黄大年.jpg" alt="黄大年">
+                        </div>
+                        <div class="hero-title-wrap">
+                            <h3>黄大年</h3>
+                            <span class="hero-years">1958-2017</span>
+                        </div>
+                    </div>
+                    <p class="hero-title">战略科学家、时代楷模</p>
+                    <div class="hero-quote">"振兴中华，乃我辈之责"</div>
+                    <p class="hero-desc">著名地球物理学家。2009年毅然放弃海外优越条件回到祖国，带领团队填补了多项技术空白。</p>
+                </div>
+
+                <div class="hero-card">
+                    <div class="hero-card-header">
+                        <div class="hero-portrait" style="background: linear-gradient(135deg, #FF6347, #FF7F50);">
+                            <img class="hero-avatar" src="images/people/王继才.jpg" alt="王继才">
+                        </div>
+                        <div class="hero-title-wrap">
+                            <h3>王继才</h3>
+                            <span class="hero-years">1960-2018</span>
+                        </div>
+                    </div>
+                    <p class="hero-title">全国时代楷模、爱国拥军模范</p>
+                    <div class="hero-quote">"守岛就是守家，守岛就是守国"</div>
+                    <p class="hero-desc">江苏省灌云县开山岛民兵哨所原所长。他与妻子王仕花32年如一日，以海岛为家，在平凡的岗位上书写了不平凡的人生华章。</p>
+                </div>
+
+                <div class="hero-card">
+                    <div class="hero-card-header">
+                        <div class="hero-portrait" style="background: linear-gradient(135deg, #32CD32, #7CFC00);">
+                            <img class="hero-avatar" src="images/people/黄文秀.jpg" alt="黄文秀">
+                        </div>
+                        <div class="hero-title-wrap">
+                            <h3>黄文秀</h3>
+                            <span class="hero-years">1989-2019</span>
+                        </div>
+                    </div>
+                    <p class="hero-title">全国优秀共产党员、时代楷模</p>
+                    <div class="hero-quote">"做人要饮水思源"</div>
+                    <p class="hero-desc">广西百色市乐业县新化镇百坭村第一书记。她放弃大城市工作机会，毅然回到家乡，奋战在脱贫攻坚第一线。2019年，年仅30岁的她在回村途中遭遇山洪，不幸牺牲。</p>
+                </div>
+
+                <div class="hero-card">
+                    <div class="hero-card-header">
+                        <div class="hero-portrait" style="background: linear-gradient(135deg, #FF69B4, #FF1493);">
+                            <img class="hero-avatar" src="images/people/屠呦呦.jpg" alt="屠呦呦">
+                        </div>
+                        <div class="hero-title-wrap">
+                            <h3>屠呦呦</h3>
+                            <span class="hero-years">1930-至今</span>
+                        </div>
+                    </div>
+                    <p class="hero-title">中国首位诺贝尔医学奖获得者</p>
+                    <div class="hero-quote">"我唯一追求的，就是为人类健康事业作出贡献"</div>
+                    <p class="hero-desc">中国中医科学院首席研究员，青蒿素发现者。她带领团队研发的青蒿素药物，拯救了全球数百万疟疾患者的生命。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="heroes-memorial">
+        <div class="memorial-content">
+            <h2>铭记历史 缅怀先烈</h2>
+            <p>英雄是民族最闪亮的坐标。他们用鲜血和生命换来了今天的和平与繁荣，他们的功勋将永远铭刻在人民心中。</p>
+            <div class="memorial-stats">
+                <div class="stat-item">
+                    <div class="stat-number">2000万+</div>
+                    <div class="stat-label">革命烈士</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">14年</div>
+                    <div class="stat-label">抗日战争</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">3年</div>
+                    <div class="stat-label">解放战争</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">70+</div>
+                    <div class="stat-label">新中国成立至今</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="heroes-cta">
+        <div class="cta-content">
+            <h2>传承英雄精神 凝聚奋进力量</h2>
+            <p>让我们以英雄为榜样，传承他们的精神，在新时代的征程中勇往直前，为实现中华民族伟大复兴的中国梦而不懈奋斗！</p>
+            <div class="cta-buttons">
+                <a href="spirit.html" class="cta-btn primary">学习精神谱系</a>
+                <a href="classics.html" class="cta-btn secondary">品读红色经典</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-stars">★ ★ ★ ★ ★</div>
+        <p class="footer-tribute">铭记历史  致敬先烈  不忘初心  砥砺前行</p>
+        <p>红色记忆·百年征程 — 中国共产党百年辉煌历程数字化展示</p>
+        <p style="margin-top:8px;">本站内容仅供学习交流，部分图片来源于网络</p>
+    </footer>
+
+    <div class="back-to-top" id="backToTop" title="返回顶部"></div>
+
+    <script src="js/main.js"></script>
+    <script src="js/heroes.js"></script>
+</body>
+</html>
