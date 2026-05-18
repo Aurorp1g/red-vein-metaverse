@@ -1,0 +1,1241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>红色地标馆 — 红色记忆·百年征程</title>
+    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/landmarks.css">
+</head>
+<body>
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-content">
+            <div class="loader-star">★</div>
+            <div class="loader-text">红色地标 · 加载中</div>
+        </div>
+    </div>
+
+    <div class="particles" id="particles"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand">
+                <div class="emblem">
+                    <svg viewBox="0 0 40 40" fill="none">
+                        <circle cx="20" cy="20" r="18" stroke="#FFD700" stroke-width="1.5" fill="none"/>
+                        <path d="M20 8 L22 16 L30 16 L24 21 L26 29 L20 24 L14 29 L16 21 L10 16 L18 16 Z" fill="#FFD700"/>
+                    </svg>
+                </div>
+                <span>红色记忆·百年征程</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li class="nav-dropdown">
+                    <a href="index.html" class="nav-dropbtn">百年征程</a>
+                    <div class="nav-dropdown-content">
+                        <a href="index.html#era1">开天辟地</a>
+                        <a href="index.html#era2">改天换地</a>
+                        <a href="index.html#era3">翻天覆地</a>
+                        <a href="index.html#era4">惊天动地</a>
+                        <a href="index.html#milestones">辉煌成就</a>
+                    </div>
+                </li>
+                <li><a href="spirit.html">精神谱系</a></li>
+                <li><a href="heroes.html">英雄人物</a></li>
+                <li><a href="classics.html">经典作品</a></li>
+                <li><a href="landmarks.html" class="active">红色地标</a></li>
+            </ul>
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="landmarks-hero">
+        <div class="landmarks-hero-content">
+            <div class="landmarks-emblem">
+                <svg width="80" height="80" viewBox="0 0 60 60" fill="none">
+                    <path d="M30 4 L34 22 L52 22 L38 33 L43 51 L30 40 L17 51 L22 33 L8 22 L26 22 Z" fill="#FFD700" stroke="#B8860B" stroke-width="0.5"/>
+                </svg>
+            </div>
+            <h1>红色地标馆</h1>
+            <p class="landmarks-subtitle">追寻红色足迹 传承革命精神</p>
+            <div class="landmarks-divider"></div>
+            <p class="landmarks-desc">每一处红色地标都是一段凝固的历史，每一座革命纪念馆都承载着革命先辈的初心与使命。这些红色地标见证了中国共产党领导人民进行革命、建设、改革的伟大历程，是开展革命传统教育和爱国主义教育的重要阵地。</p>
+        </div>
+        <div class="scroll-hint">
+            <span>向下探索</span>
+            <div class="arrow"></div>
+        </div>
+    </section>
+
+    <section class="landmarks-intro">
+        <div class="container">
+            <div class="intro-cards">
+                <div class="intro-card">
+                    <div class="intro-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    </div>
+                    <h3>革命圣地去处</h3>
+                    <p>从上海中共一大会址到嘉兴南湖，从井冈山到延安，这些革命圣地承载着中国共产党人的初心与使命。</p>
+                </div>
+                <div class="intro-card">
+                    <div class="intro-icon">
+                        <svg viewBox="0 0 24 24"><path d="M19 3H5C3.9 3 3 3.9 3 5v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5C21 3.9 20.1 3 19 3zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+                    </div>
+                    <h3>纪念馆宇林立</h3>
+                    <p>各地革命纪念馆、烈士陵园、纪念碑塔，记录着革命先烈的丰功伟绩，传承着不朽的革命精神。</p>
+                </div>
+                <div class="intro-card">
+                    <div class="intro-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>
+                    </div>
+                    <h3>红色教育基地</h3>
+                    <p>这些红色地标已成为爱国主义教育示范基地，让后人铭记历史、缅怀先烈、珍爱和平、开创未来。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="landmarks-map-section">
+        <div id="landmarks-map"></div>
+    </section>
+
+    <section class="landmark-region" id="jian-dang">
+        <div class="region-header">
+            <h2>建党伟业</h2>
+            <p>开天辟地 · 星火初燃</p>
+        </div>
+        <div class="landmarks-grid">
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/中共一大会址.jpg" alt="中共一大会址" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>中共一大纪念馆</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>上海市黄浦区</span>
+                    </div>
+                    <h3>中国共产党第一次全国代表大会会址</h3>
+                    <p>这是一栋砖木结构的石库门建筑，位于上海法租界望志路106号。1921年7月23日，中国共产党第一次全国代表大会在此召开，宣告了中国共产党的正式成立，是中华民族发展史上开天辟地的大事变。</p>
+                    <div class="landmark-significance">
+                        <p>中共一大会址是中国共产党的诞生地，中国共产党从这里出发，开启了中华民族伟大复兴的历史征程。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">建党圣地</span>
+                        <span class="landmark-tag">全国重点文物保护</span>
+                        <span class="landmark-tag">世界遗产</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/中共二大会址.jpg" alt="中共二大会址" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>中共二大会址</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>上海市静安区</span>
+                    </div>
+                    <h3>中国共产党第二次全国代表大会会址</h3>
+                    <p>1922年7月16日至23日，中国共产党第二次全国代表大会在此召开。大会第一次明确提出了反帝反封建的民主革命纲领，区分了党的最高纲领和最低纲领，通过了党的第一部党章。</p>
+                    <div class="landmark-significance">
+                        <p>中共二大在中国近代史上第一次明确提出了反帝反封建的民主革命纲领，为苦难深重的中华民族指明了革命方向。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">党的二大召开地</span>
+                        <span class="landmark-tag">首部党章诞生地</span>
+                        <span class="landmark-tag">重点文物保护</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/嘉兴南湖红船.jpg" alt="嘉兴南湖红船" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>南湖红船</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>浙江省嘉兴市南湖区</span>
+                    </div>
+                    <h3>嘉兴南湖红船</h3>
+                    <p>1921年7月31日，中国共产党第一次全国代表大会因遭法租界巡捕袭扰，在嘉兴南湖的红船上完成了最后一天的议程，宣告了中国共产党的正式成立。</p>
+                    <div class="landmark-significance">
+                        <p>"红船精神"——开天辟地、敢为人先的首创精神，坚定理想、百折不挠的奋斗精神，立党为公、忠诚为民的奉献精神，是中国革命精神之源。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">红船精神</span>
+                        <span class="landmark-tag">党史教育基地</span>
+                        <span class="landmark-tag">5A级景区</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/李大钊烈士陵园.jpg" alt="李大钊烈士陵园" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>李大钊烈士陵园</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>北京市海淀区</span>
+                    </div>
+                    <h3>李大钊烈士陵园</h3>
+                    <p>李大钊是中国共产主义运动的先驱、中国共产党的主要创始人之一。1889年10月29日出生于河北乐亭，1927年4月28日在北京被奉系军阀杀害。陵园位于李大钊烈士当年就义的西交民巷附近。</p>
+                    <div class="landmark-significance">
+                        <p>"试看将来的环球，必是赤旗的世界！"——李大钊为中国共产党的建立和马克思主义在中国的传播作出了不可磨灭的贡献。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">英烈纪念</span>
+                        <span class="landmark-tag">党史教育基地</span>
+                        <span class="landmark-tag">爱国主义教育基地</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/新文化运动纪念馆.jpg" alt="新文化运动纪念馆" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>新文化运动纪念馆</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>北京市东城区</span>
+                    </div>
+                    <h3>新文化运动纪念馆</h3>
+                    <p>新文化运动纪念馆位于原北京大学沙滩红楼，是新文化运动的重要阵地。五四运动从这里发源，马克思主义从这里开始广泛传播，陈独秀、李大钊、毛泽东等曾在此工作和生活。</p>
+                    <div class="landmark-significance">
+                        <p>新文化运动和五四运动是中国近代史上具有划时代意义的伟大事件，为中国共产党的成立奠定了思想基础。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">五四纪念</span>
+                        <span class="landmark-tag">党史教育基地</span>
+                        <span class="landmark-tag">爱国主义教育基地</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="landmark-region" id="gong-nong">
+        <div class="region-header">
+            <h2>建党初期工农运动</h2>
+            <p>工人觉醒 · 统一战线</p>
+        </div>
+        <div class="landmarks-grid">
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/长辛店二七纪念馆.jpg" alt="长辛店二七纪念馆" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>长辛店二七纪念馆</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>北京市丰台区</span>
+                    </div>
+                    <h3>长辛店二七纪念馆</h3>
+                    <p>长辛店是中国早期铁路工人运动的中心。1923年2月7日，京汉铁路工人在此举行大罢工，遭到反动军警镇压，造成"二七惨案"。长辛店工人俱乐部是马克思主义与中国工人运动相结合的成功典范。</p>
+                    <div class="landmark-significance">
+                        <p>"二七精神"——英勇斗争、不怕牺牲的革命精神，激励着一代又一代中国工人为实现中华民族伟大复兴而奋斗。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">工运纪念</span>
+                        <span class="landmark-tag">革命传统教育</span>
+                        <span class="landmark-tag">爱国主义教育基地</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/周公馆.jpg" alt="周公馆" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>周公馆</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>上海市黄浦区</span>
+                    </div>
+                    <h3>中国共产党代表团驻沪办事处（周公馆）</h3>
+                    <p>1946年至1947年，周恩来同志曾在此工作和生活，这是中国共产党在国民党统治区设立的唯一公开办事机构。周公馆保存了大量的历史文物和文献资料，是研究中共党史和统一战线工作的重要场所。</p>
+                    <div class="landmark-significance">
+                        <p>周公馆是抗日战争胜利后，中国共产党在上海开展统一战线工作和革命活动的重要历史见证。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">驻沪办事处</span>
+                        <span class="landmark-tag">革命旧址</span>
+                        <span class="landmark-tag">重点文物保护</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="landmark-region" id="jinggang">
+        <div class="region-header">
+            <h2>井冈山道路</h2>
+            <p>农村包围城市 · 武装夺取政权</p>
+        </div>
+        <div class="landmarks-grid">
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/井冈山茨坪旧居群.jpg" alt="井冈山茨坪旧居群" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>井冈山茨坪</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>江西省吉安市井冈山市</span>
+                    </div>
+                    <h3>井冈山茨坪旧居群</h3>
+                    <p>茨坪是井冈山革命斗争时期的中心，这里保存着毛泽东、朱德等老一辈革命家的旧居。1927年10月至1929年1月，毛泽东常在此居住办公，指导井冈山根据地的建设与发展。</p>
+                    <div class="landmark-significance">
+                        <p>井冈山被誉为"中国革命的摇篮"，开创了农村包围城市、武装夺取政权的正确革命道路。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">革命摇篮</span>
+                        <span class="landmark-tag">红色圣地</span>
+                        <span class="landmark-tag">世界遗产</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/黄洋界保卫战遗址.jpg" alt="黄洋界保卫战遗址" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>黄洋界哨口</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>江西省井冈山市黄洋界</span>
+                    </div>
+                    <h3>黄洋界保卫战遗址</h3>
+                    <p>黄洋界是井冈山五大哨口之一，海拔1343米，地势险要。1928年8月，红军在黄洋界以不足一个营的兵力，打退了国民党军四个团的进攻，取得了黄洋界保卫战的伟大胜利。</p>
+                    <div class="landmark-significance">
+                        <p>"黄洋界上炮声隆，报道敌军宵遁"——毛泽东《西江月·井冈山》，记录了这场以少胜多的光辉战例。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">保卫战遗址</span>
+                        <span class="landmark-tag">军事要塞</span>
+                        <span class="landmark-tag">自然奇观</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/茅坪八角楼.jpg" alt="茅坪八角楼" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>八角楼</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>江西省井冈山市茅坪村</span>
+                    </div>
+                    <h3>茅坪八角楼</h3>
+                    <p>八角楼因楼顶有一个八角形天窗而得名。1927年10月至1929年2月，毛泽东在八角楼的油灯下，写下了《中国的红色政权为什么能够存在？》和《井冈山的斗争》两篇光辉著作。</p>
+                    <div class="landmark-significance">
+                        <p>八角楼的灯光照亮了中国革命的道路，为中国革命指明了前进方向，奠定了"工农武装割据"理论的基石。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">革命旧址</span>
+                        <span class="landmark-tag">理论诞生地</span>
+                        <span class="landmark-tag">重点文物保护</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/毛泽东同志故居.jpg" alt="毛泽东同志故居" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>韶山毛泽东故居</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>湖南省韶山市韶山乡</span>
+                    </div>
+                    <h3>毛泽东同志故居</h3>
+                    <p>这是一座普普通通的江南农舍，坐北朝南，背山面水。1893年12月26日，毛泽东诞生在这里并度过了童年和少年时代。1921年和1927年，毛泽东曾回到这里从事革命活动。</p>
+                    <div class="landmark-significance">
+                        <p>这里是了解毛泽东生平、缅怀领袖丰功伟绩的重要场所，是进行革命传统教育的重要基地。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">伟人故里</span>
+                        <span class="landmark-tag">5A级景区</span>
+                        <span class="landmark-tag">全国重点文物保护</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/刘少奇同志故居.jpg" alt="刘少奇同志故居" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>花明楼</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>湖南省宁乡市花明楼镇</span>
+                    </div>
+                    <h3>刘少奇同志故居</h3>
+                    <p>刘少奇故居是一栋完整的普通农舍，为砖木结构，青瓦白墙。1898年11月24日，刘少奇诞生于此。故居现有文物资料和模型展，展现了刘少奇为中国革命和建设事业不懈奋斗的一生。</p>
+                    <div class="landmark-significance">
+                        <p>刘少奇是中华人民共和国开国元勋，中国共产党和中华人民共和国主要领导人之一，为民族独立和人民解放事业作出卓越贡献。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">伟人故里</span>
+                        <span class="landmark-tag">5A级景区</span>
+                        <span class="landmark-tag">革命纪念地</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/彭德怀同志故居.jpg" alt="彭德怀同志故居" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>彭德怀故居</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>湖南省湘潭县乌石镇</span>
+                    </div>
+                    <h3>彭德怀同志故居</h3>
+                    <p>彭德怀故居始建于1925年，是一栋具有湘中传统特色的农舍。彭德怀在此度过了少年时代，1927年他回到家乡开展农民运动，组织成立了湘潭农民赤卫队。这里是了解彭德怀革命生涯的重要场所。</p>
+                    <div class="landmark-significance">
+                        <p>彭德怀是中华人民共和国开国元帅，杰出的无产阶级革命家、军事家，为中国革命和国防现代化建设立下不朽功勋。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">元帅故居</span>
+                        <span class="landmark-tag">红色纪念地</span>
+                        <span class="landmark-tag">革命传统教育基地</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/瑞金共和国摇篮.jpg" alt="瑞金共和国摇篮" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>瑞金</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>江西省瑞金市</span>
+                    </div>
+                    <h3>瑞金共和国摇篮</h3>
+                    <p>瑞金是中华苏维埃共和国临时中央政府所在地，被誉为"红色故都"和"共和国摇篮"。1931年11月，中华苏维埃第一次全国代表大会在瑞金召开，宣告了中华苏维埃共和国临时中央政府的成立。</p>
+                    <div class="landmark-significance">
+                        <p>瑞金是中国共产党治国理政的最初实践，为新中国的建立奠定了坚实基础，是进行革命传统教育的重要基地。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">共和国摇篮</span>
+                        <span class="landmark-tag">5A级景区</span>
+                        <span class="landmark-tag">红色旅游经典</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="landmark-region" id="chang-zheng">
+        <div class="region-header">
+            <h2>长征与转折</h2>
+            <p>生死攸关的转折点 · 伟大长征的里程碑</p>
+        </div>
+        <div class="landmarks-grid">
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/遵义会议会址.jpg" alt="遵义会议会址" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>遵义会议会址</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>贵州省遵义市红花岗区</span>
+                    </div>
+                    <h3>遵义会议会址</h3>
+                    <p>遵义会议会址原为黔军第二师师长柏辉章的官邸，是一座砖木结构、中西合璧的两层楼房。1935年1月15日至17日，中共中央在此召开了著名的遵义会议，确立了毛泽东在党中央和红军的领导地位。</p>
+                    <div class="landmark-significance">
+                        <p>遵义会议是党的历史上一个生死攸关的转折点，标志着中国共产党从幼年走向成熟，在危急关头挽救了党、挽救了红军、挽救了中国革命。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">转折点</span>
+                        <span class="landmark-tag">全国重点文物保护</span>
+                        <span class="landmark-tag">爱国主义教育基地</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/娄山关战斗遗址.jpg" alt="娄山关战斗遗址" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>娄山关</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>贵州省遵义市汇川区</span>
+                    </div>
+                    <h3>娄山关战斗遗址</h3>
+                    <p>娄山关是黔北要冲，自古为兵家必争之地。1935年2月，红军在长征途中攻克娄山关，取得了长征以来的首次大捷。毛泽东登上娄山关，写下了著名的《忆秦娥·娄山关》词作。</p>
+                    <div class="landmark-significance">
+                        <p>"雄关漫道真如铁，而今迈步从头越"——娄山关大捷是长征途中最辉煌的胜利之一，极大地鼓舞了红军的士气。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">长征纪念地</span>
+                        <span class="landmark-tag">战斗遗址</span>
+                        <span class="landmark-tag">诗词诞生地</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/泸定桥.jpg" alt="泸定桥" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>大渡河</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>四川省甘孜藏族自治州泸定县</span>
+                    </div>
+                    <h3>泸定桥</h3>
+                    <p>泸定桥建于1705年，全长103米，宽3米，由13根铁链组成，是中国古代桥梁建筑的杰作。1935年5月29日，红军22勇士在枪林弹雨中飞夺泸定桥，粉碎了国民党军南追北堵的企图。</p>
+                    <div class="landmark-significance">
+                        <p>"金沙水拍云崖暖，大渡桥横铁索寒"——飞夺泸定桥是长征途中最惊险的战斗之一，是红军英雄主义和革命精神的集中体现。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">长征纪念地</span>
+                        <span class="landmark-tag">全国重点文物保护</span>
+                        <span class="landmark-tag">红色旅游经典</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/南昌八一起义纪念馆.jpg" alt="南昌八一起义纪念馆" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>南昌八一起义纪念馆</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>江西省南昌市西湖区</span>
+                    </div>
+                    <h3>南昌八一起义纪念馆</h3>
+                    <p>1927年8月1日，周恩来、贺龙、叶挺、朱德、刘伯承等领导南昌起义，打响了武装反抗国民党反动派的第一枪，标志着中国共产党独立领导革命战争、创建人民军队的开始。</p>
+                    <div class="landmark-significance">
+                        <p>南昌起义是中国人民解放军的诞生之日，每年的8月1日被确立为中国人民解放军建军节。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">建军圣地</span>
+                        <span class="landmark-tag">革命旧址</span>
+                        <span class="landmark-tag">爱国主义教育基地</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="landmark-region" id="yan-an">
+        <div class="region-header">
+            <h2>圣地延安</h2>
+            <p>革命圣地 · 延安精神发源地</p>
+        </div>
+        <div class="landmarks-grid">
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/枣园革命旧址.jpg" alt="枣园革命旧址" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>枣园</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>陕西省延安市宝塔区</span>
+                    </div>
+                    <h3>枣园革命旧址</h3>
+                    <p>枣园是中共中央书记处1943年至1947年的所在地。毛泽东、刘少奇、周恩来、朱德、任弼时等老一辈革命家曾在这里居住和工作。这里曾是领导全党开展整风运动和大生产运动的重要指挥中心。</p>
+                    <div class="landmark-significance">
+                        <p>枣园见证了中国共产党从胜利走向胜利的光辉历程，是延安精神的重要发源地和历史见证。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">革命旧址</span>
+                        <span class="landmark-tag">5A级景区</span>
+                        <span class="landmark-tag">爱国主义教育基地</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/杨家岭革命旧址.jpg" alt="杨家岭革命旧址" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>杨家岭</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>陕西省延安市宝塔区</span>
+                    </div>
+                    <h3>杨家岭革命旧址</h3>
+                    <p>杨家岭是中共中央1938年至1947年的所在地。这里曾召开过具有重大历史意义的党的第七次全国代表大会，著名的延安文艺座谈会也在此举行。毛泽东在这里写下了《实践论》《矛盾论》《论持久战》等重要著作。</p>
+                    <div class="landmark-significance">
+                        <p>杨家岭是延安时期最重要的革命旧址之一，见证了中国共产党由小到大、由弱变强的伟大历程。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">中共七大召开地</span>
+                        <span class="landmark-tag">文艺座谈会召开地</span>
+                        <span class="landmark-tag">重点文物保护</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/宝塔山.jpg" alt="宝塔山" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>宝塔山</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>陕西省延安市宝塔区</span>
+                    </div>
+                    <h3>宝塔山</h3>
+                    <p>宝塔山古称嘉岭山，因山顶有一座建于唐代的宝塔而得名。宝塔高44米，共九层，是延安的标志性建筑。在革命战争年代，宝塔山成为延安的象征，吸引无数热血青年奔赴革命圣地。</p>
+                    <div class="landmark-significance">
+                        <p>"几回回梦里回延安，双手搂定宝塔山"——贺敬之《回延安》。宝塔山是延安精神的象征，是中国革命的灯塔。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">革命圣山</span>
+                        <span class="landmark-tag">延安地标</span>
+                        <span class="landmark-tag">5A级景区</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/西安事变纪念馆.jpg" alt="西安事变纪念馆" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>西安事变旧址</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>陕西省西安市</span>
+                    </div>
+                    <h3>西安事变纪念馆</h3>
+                    <p>纪念馆包括张学良将军公馆、杨虎城将军止园别墅旧址。1936年12月12日，张学良、杨虎城在此扣留蒋介石，发动了震惊中外的西安事变，成为扭转时局的关键，推动了第二次国共合作和抗日民族统一战线的形成。</p>
+                    <div class="landmark-significance">
+                        <p>西安事变的和平解决，成为扭转时局的关键，标志着十年内战的基本结束和抗日民族统一战线的初步形成。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">抗战纪念</span>
+                        <span class="landmark-tag">爱国主义教育基地</span>
+                        <span class="landmark-tag">重点文物保护</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/八路军西安办事处纪念馆.jpg" alt="八路军西安办事处纪念馆" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>八路军西安办事处</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>陕西省西安市新城区</span>
+                    </div>
+                    <h3>八路军西安办事处纪念馆</h3>
+                    <p>八路军西安办事处成立于1937年8月，是第二次国共合作的产物。这里曾是中共中央和八路军在西安设立的公开办事机构，承担着联络、接待、运输物资等重要任务，为抗日民族统一战线作出了重要贡献。</p>
+                    <div class="landmark-significance">
+                        <p>八路军西安办事处是抗战时期党的对外联络的重要窗口，为争取抗战胜利作出了不可磨灭的历史贡献。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">抗战纪念</span>
+                        <span class="landmark-tag">革命旧址</span>
+                        <span class="landmark-tag">红色旅游经典</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="landmark-region" id="kang-zhan">
+        <div class="region-header">
+            <h2>抗战烽火</h2>
+            <p>全民族抗战 · 中流砥柱</p>
+        </div>
+        <div class="landmarks-grid">
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/八路军驻洛办事处纪念馆.jpg" alt="八路军驻洛办事处纪念馆" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>洛八办纪念馆</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>河南省洛阳市老城区</span>
+                    </div>
+                    <h3>八路军驻洛办事处纪念馆</h3>
+                    <p>八路军驻洛办事处纪念馆简称"洛八办"，是抗日战争时期八路军在洛阳设立的办事机构。1938年至1942年间，洛八办在传递情报、转运物资、掩护同志等方面发挥了重要作用。</p>
+                    <div class="landmark-significance">
+                        <p>洛八办是连接延安与华北、华东前线的重要红色交通站，为抗日战争的胜利作出了特殊贡献，是珍贵的革命历史遗产。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">抗战纪念</span>
+                        <span class="landmark-tag">革命旧址</span>
+                        <span class="landmark-tag">爱国主义教育基地</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/八路军驻新疆办事处纪念馆.jpg" alt="八路军驻新疆办事处纪念馆" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>八路军驻新疆办事处</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>新疆维吾尔自治区乌鲁木齐市</span>
+                    </div>
+                    <h3>八路军驻新疆办事处纪念馆</h3>
+                    <p>1938年至1942年，八路军驻新疆办事处在抗日民族统一战线方针指导下，在新疆开展抗日救亡活动。陈云、邓发、陈潭秋等同志曾在此工作。1942年，办事处被迫关闭，陈潭秋、毛泽东等同志的亲属被盛世才逮捕。</p>
+                    <div class="landmark-significance">
+                        <p>八路军驻新疆办事处是中国共产党在新疆开展革命活动的重要历史见证，为维护新疆稳定、促进抗战胜利作出了重要贡献。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">抗战纪念</span>
+                        <span class="landmark-tag">革命旧址</span>
+                        <span class="landmark-tag">爱国主义教育基地</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/东北抗联博物馆.jpg" alt="东北抗联博物馆" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>东北抗联博物馆</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>黑龙江省哈尔滨市南岗区</span>
+                    </div>
+                    <h3>东北抗联博物馆</h3>
+                    <p>东北抗日联军是在中国共产党领导下活跃于东北地区的人民抗日武装力量。在极其艰苦的条件下，抗联战士坚持抗战十四年，涌现出杨靖宇、赵尚志、赵一曼等民族英雄。</p>
+                    <div class="landmark-significance">
+                        <p>东北抗联精神——勇赴国难、自觉担当、顽强抗争、舍生取义，是中华民族宝贵的精神财富，激励着一代又一代中国人砥砺前行。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">抗联精神</span>
+                        <span class="landmark-tag">抗战纪念</span>
+                        <span class="landmark-tag">爱国主义教育基地</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/台儿庄大战纪念馆.jpg" alt="台儿庄大战纪念馆" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>台儿庄大战纪念馆</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>山东省枣庄市台儿庄区</span>
+                    </div>
+                    <h3>台儿庄大战纪念馆</h3>
+                    <p>1938年3月至4月，中国军队在台儿庄与日军展开激战，歼灭日军1万余人，取得抗战以来的重大胜利。台儿庄大捷打击了日本侵略者的嚣张气焰，鼓舞了全国军民抗战必胜的信心。</p>
+                    <div class="landmark-significance">
+                        <p>台儿庄大战是抗日战争正面战场上中国军队首次重大胜利，充分体现了中华民族不屈不挠的抗争精神。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">抗战纪念</span>
+                        <span class="landmark-tag">5A级景区</span>
+                        <span class="landmark-tag">爱国主义教育基地</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="landmark-region" id="jie-fang">
+        <div class="region-header">
+            <h2>解放战争</h2>
+            <p>战略决战 · 夺取全国胜利</p>
+        </div>
+        <div class="landmarks-grid">
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/西柏坡纪念馆.jpg" alt="西柏坡纪念馆" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>西柏坡</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>河北省石家庄市平山县</span>
+                    </div>
+                    <h3>西柏坡纪念馆</h3>
+                    <p>西柏坡是解放战争后期中共中央和中国人民解放军总部所在地。在这里，党中央指挥了辽沈、淮海、平津三大战役，召开了七届二中全会，毛泽东同志提出了"两个务必"的重要思想。</p>
+                    <div class="landmark-significance">
+                        <p>"新中国从这里走来"——西柏坡是中国革命史上一个重要的转折点，是中国共产党"进京赶考"的出发地。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">革命圣地</span>
+                        <span class="landmark-tag">5A级景区</span>
+                        <span class="landmark-tag">爱国主义教育基地</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/辽沈战役纪念馆.jpg" alt="辽沈战役纪念馆" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>辽沈战役纪念馆</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>辽宁省锦州市</span>
+                    </div>
+                    <h3>辽沈战役纪念馆</h3>
+                    <p>辽沈战役（1948年9月-11月）是解放战争三大战役之一，历时52天，歼灭国民党军47万余人，解放了东北全境，为全国解放战争的胜利奠定了物质基础。</p>
+                    <div class="landmark-significance">
+                        <p>辽沈战役的胜利使人民解放军在数量上首次超过国民党军队，改变了国共双方的力量对比，加速了全国解放战争的胜利进程。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">战役纪念</span>
+                        <span class="landmark-tag">红色旅游经典</span>
+                        <span class="landmark-tag">爱国主义教育基地</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/淮海战役纪念馆.jpg" alt="淮海战役纪念馆" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>淮海战役纪念馆</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>江苏省徐州市</span>
+                    </div>
+                    <h3>淮海战役纪念馆</h3>
+                    <p>淮海战役（1948年11月-1949年1月）是解放战争三大战役中规模最大、歼敌最多的一次战略性决战。人民解放军以60万兵力战胜国民党80万军队，为解放全中国奠定了坚实基础。</p>
+                    <div class="landmark-significance">
+                        <p>"60万战胜80万"——淮海战役的胜利是人民群众用小车推出来的，充分体现了人民战争的巨大威力。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">战役纪念</span>
+                        <span class="landmark-tag">红色旅游经典</span>
+                        <span class="landmark-tag">爱国主义教育基地</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/平津战役纪念馆.jpg" alt="平津战役纪念馆" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>平津战役纪念馆</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>天津市红桥区</span>
+                    </div>
+                    <h3>平津战役纪念馆</h3>
+                    <p>平津战役（1948年11月-1949年1月）是解放战争三大战役的最后一战。在中国人民解放军的强大攻势和耐心争取下，北平获得和平解放，天津也相继解放，华北全境基本解放。</p>
+                    <div class="landmark-significance">
+                        <p>平津战役的胜利使古都北平免遭战火破坏，保护了历史文化遗产，是中国人民解放军光辉战史的重要组成部分。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">战役纪念</span>
+                        <span class="landmark-tag">革命传统教育</span>
+                        <span class="landmark-tag">爱国主义教育基地</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/渡江胜利纪念馆.jpg" alt="渡江胜利纪念馆" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>渡江胜利纪念馆</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>江苏省南京市鼓楼区</span>
+                    </div>
+                    <h3>渡江胜利纪念馆</h3>
+                    <p>1949年4月23日，人民解放军渡过长江，解放了南京。渡江胜利纪念馆再现了"钟山风雨起苍黄，百万雄师过大江"的壮阔场景，是纪念南京解放、庆祝新中国成立的重要红色纪念地。</p>
+                    <div class="landmark-significance">
+                        <p>"虎踞龙盘今胜昔，天翻地覆慨而慷"——渡江战役的胜利，宣告了国民党反动统治的覆灭，标志着新民主主义革命的伟大胜利。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">解放战争纪念</span>
+                        <span class="landmark-tag">红色旅游经典</span>
+                        <span class="landmark-tag">爱国主义教育基地</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/孟良崮战役纪念馆.jpg" alt="孟良崮战役纪念馆" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>孟良崮战役纪念馆</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>山东省临沂市蒙阴县</span>
+                    </div>
+                    <h3>孟良崮战役纪念馆</h3>
+                    <p>1947年5月，华东野战军在孟良崮地区全歼国民党军整编第74师，击毙师长张灵甫，粉碎了国民党军对山东解放区的重点进攻，是解放战争的重要转折点。</p>
+                    <div class="landmark-significance">
+                        <p>孟良崮战役被誉为"百万军中取上将首级"，充分体现了人民军队敢打必胜的英雄气概和人民群众的有力支援。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">战役纪念</span>
+                        <span class="landmark-tag">红色旅游经典</span>
+                        <span class="landmark-tag">爱国主义教育基地</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="landmark-region" id="xin-zhong-guo">
+        <div class="region-header">
+            <h2>新中国纪念地</h2>
+            <p>新中国从这里走来 · 铭记历史</p>
+        </div>
+        <div class="landmarks-grid">
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/天安门广场.jpg" alt="天安门广场" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>天安门广场</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>北京市东城区</span>
+                    </div>
+                    <h3>天安门广场</h3>
+                    <p>天安门广场是世界上最大的城市广场，面积达44万平方米。1949年10月1日，毛泽东在天安门城楼上庄严宣告中华人民共和国成立。这里是中国举行重大庆典和集会的场所，是共和国的象征。</p>
+                    <div class="landmark-significance">
+                        <p>天安门广场是新中国的政治中心，见证了新中国成立以来的所有重大历史事件，是中华民族走向复兴的重要里程碑。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">共和国象征</span>
+                        <span class="landmark-tag">开国大典举行地</span>
+                        <span class="landmark-tag">世界文化遗产</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/中国人民革命军事博物馆.jpg" alt="中国人民革命军事博物馆" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>中国人民革命军事博物馆</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>北京市海淀区</span>
+                    </div>
+                    <h3>中国人民革命军事博物馆</h3>
+                    <p>中国人民革命军事博物馆是中国唯一的国家级军事博物馆，收藏着从土地革命战争到改革开放各个历史时期的珍贵文物。馆内展示了人民军队在中国共产党领导下，从胜利走向胜利的光辉历程。</p>
+                    <div class="landmark-significance">
+                        <p>军事博物馆是研究中国人民解放军历史、展示国防和军队建设成就的重要阵地，是进行革命传统教育的重要场所。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">国家级博物馆</span>
+                        <span class="landmark-tag">军事纪念</span>
+                        <span class="landmark-tag">红色旅游经典</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/香山革命旧址.jpg" alt="香山革命旧址" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>香山</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>北京市海淀区</span>
+                    </div>
+                    <h3>香山革命旧址</h3>
+                    <p>香山是中国革命胜利前夕中共中央和解放军总部所在地。1949年3月至9月，毛泽东等中央领导同志在香山指挥了渡江战役，筹备了新政协会议和开国大典。这里是中共中央在人民解放战争走向全国胜利过渡时期的指挥中心。</p>
+                    <div class="landmark-significance">
+                        <p>香山革命旧址见证了新中国成立前夜的峥嵘岁月，是理解"新中国从这里走来"的重要历史坐标。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">中央驻地旧址</span>
+                        <span class="landmark-tag">新中国筹备地</span>
+                        <span class="landmark-tag">重点文物保护</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/重庆红岩革命纪念馆.jpg" alt="重庆红岩革命纪念馆" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>红岩革命纪念馆</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>重庆市渝中区</span>
+                    </div>
+                    <h3>红岩革命纪念馆</h3>
+                    <p>红岩革命纪念馆包括红岩革命纪念馆和原中共中央南方局八路军驻重庆办事处旧址。周恩来、董必武、叶剑英等老一辈革命家曾在此战斗和工作，为争取民族独立和人民解放作出了卓越贡献。</p>
+                    <div class="landmark-significance">
+                        <p>"红岩精神"——崇高思想境界、坚定理想信念、巨大人格力量、浩然革命正气的有机统一，是中华民族宝贵的精神财富。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">红岩精神</span>
+                        <span class="landmark-tag">革命旧址</span>
+                        <span class="landmark-tag">5A级景区</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/南京大屠杀纪念馆.jpg" alt="南京大屠杀纪念馆" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>南京大屠杀纪念馆</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>江苏省南京市建邺区</span>
+                    </div>
+                    <h3>南京大屠杀纪念馆</h3>
+                    <p>侵华日军南京大屠杀遇难同胞纪念馆是为铭记1937年12月13日侵华日军攻占南京后实施的南京大屠杀事件而建的纪念性场馆。馆内保存了大量珍贵的历史资料和文物，是国家一级博物馆。</p>
+                    <div class="landmark-significance">
+                        <p>"前事不忘，后事之师"——纪念馆承载着沉重的历史记忆，是进行爱国主义教育、铭记历史、珍爱和平的重要基地。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">抗战纪念</span>
+                        <span class="landmark-tag">国家级博物馆</span>
+                        <span class="landmark-tag">世界记忆名录</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="landmark-region" id="nan-yue">
+        <div class="region-header">
+            <h2>南粤风云</h2>
+            <p>英雄城市 · 革命风暴</p>
+        </div>
+        <div class="landmarks-grid">
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/广州起义纪念馆.jpg" alt="广州起义纪念馆" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>广州起义纪念馆</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>广东省广州市越秀区</span>
+                    </div>
+                    <h3>广州起义纪念馆</h3>
+                    <p>1927年12月11日，张太雷、叶挺、叶剑英等领导了广州起义，建立广州苏维埃政府。起义失败后，起义总指挥张太雷英勇牺牲。纪念馆位于起义旧址——原国民政府公安局内。</p>
+                    <div class="landmark-significance">
+                        <p>广州起义与南昌起义、秋收起义一起，是中国共产党独立领导革命战争的伟大开端，在中国革命史上具有重要意义。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">起义纪念</span>
+                        <span class="landmark-tag">革命旧址</span>
+                        <span class="landmark-tag">爱国主义教育基地</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/百色起义纪念馆.jpg" alt="百色起义纪念馆" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>百色起义纪念馆</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>广西壮族自治区百色市</span>
+                    </div>
+                    <h3>百色起义纪念馆</h3>
+                    <p>1929年12月11日，邓小平、张云逸、雷经天等领导百色起义，创建右江革命根据地和中国工农红军第七军。百色起义是继南昌起义、秋收起义和广州起义之后，中国共产党独立领导的一次重要武装起义。</p>
+                    <div class="landmark-significance">
+                        <p>百色起义为壮、汉、瑶等各族人民翻身解放指明了道路，在中国革命史上写下了光辉的一页，是进行革命传统教育的重要基地。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">起义纪念</span>
+                        <span class="landmark-tag">红色旅游经典</span>
+                        <span class="landmark-tag">爱国主义教育基地</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="landmark-region" id="ying-lie">
+        <div class="region-header">
+            <h2>英烈忠魂</h2>
+            <p>缅怀先烈 · 铭记历史</p>
+        </div>
+        <div class="landmarks-grid">
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/雨花台烈士陵园.jpg" alt="雨花台烈士陵园" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>雨花台</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>江苏省南京市雨花台区</span>
+                    </div>
+                    <h3>雨花台烈士陵园</h3>
+                    <p>雨花台是新民主主义革命时期中国共产党人和爱国志士的集中殉难地。从1927年至1949年，数万名革命烈士在此被杀害。邓中夏、恽代英、罗登贤等无数革命先烈在此英勇就义，用生命诠释了共产主义理想。</p>
+                    <div class="landmark-significance">
+                        <p>"千古英雄志，雨花铸忠魂"。雨花台是全国爱国主义教育示范基地，是缅怀革命先烈、传承革命精神的重要场所。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">烈士陵园</span>
+                        <span class="landmark-tag">全国爱国主义教育基地</span>
+                        <span class="landmark-tag">重点文物保护</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/梅园新村纪念馆.jpg" alt="梅园新村纪念馆" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>梅园新村</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>江苏省南京市玄武区</span>
+                    </div>
+                    <h3>梅园新村纪念馆</h3>
+                    <p>1946年5月至1947年3月，以周恩来为首的中共代表团曾在此办公居住，与国民党政府进行和平谈判。这里保存着大量的历史文物和文献资料，展现了老一辈革命家为了民族解放事业不懈奋斗的光辉历程。</p>
+                    <div class="landmark-significance">
+                        <p>梅园新村是中国共产党与国民党谈判的重要历史见证，是进行革命传统教育和爱国主义教育的重要基地。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">谈判旧址</span>
+                        <span class="landmark-tag">革命纪念馆</span>
+                        <span class="landmark-tag">红色旅游经典</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landmark-card">
+                <img class="landmark-image" src="images/landmarks/新疆生产建设兵团军垦博物馆.jpg" alt="新疆生产建设兵团军垦博物馆" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="landmark-placeholder" style="display:none;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>石河子</span>
+                </div>
+                <div class="landmark-content">
+                    <div class="landmark-location">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                        <span>新疆维吾尔自治区石河子市</span>
+                    </div>
+                    <h3>新疆生产建设兵团军垦博物馆</h3>
+                    <p>石河子市是新疆生产建设兵团的发源地。1950年，中国人民解放军第一野战军一兵团第二军教导团就地转业，在此开发建设新城。军垦博物馆展示了军垦战士艰苦创业的光辉历程，是传承红色基因的重要基地。</p>
+                    <div class="landmark-significance">
+                        <p>石河子"从无到有、从小到大"的发展历程，是中国人民解放军"敢教日月换新天"革命精神的生动写照。</p>
+                    </div>
+                    <div class="landmark-tags">
+                        <span class="landmark-tag">军垦纪念</span>
+                        <span class="landmark-tag">红色旅游经典</span>
+                        <span class="landmark-tag">爱国主义教育基地</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="image-viewer" id="imageViewer">
+        <div class="viewer-overlay"></div>
+        <div class="viewer-content">
+            <button class="viewer-close" id="viewerClose">&times;</button>
+            <button class="viewer-prev" id="viewerPrev">&#10094;</button>
+            <img class="viewer-image" id="viewerImage" src="" alt="">
+            <button class="viewer-next" id="viewerNext">&#10095;</button>
+            <div class="viewer-caption" id="viewerCaption"></div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-stars">★ ★ ★ ★ ★</div>
+        <p class="footer-tribute">铭记历史  致敬先烈  不忘初心  砥砺前行</p>
+        <p>红色记忆·百年征程 — 中国共产党百年辉煌历程数字化展示</p>
+        <p style="margin-top:8px;">本站内容仅供学习交流，部分图片来源于网络</p>
+    </footer>
+
+    <div class="back-to-top" id="backToTop" title="返回顶部"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+    <script src="js/china.js"></script>
+    <script src="js/landmarks-map.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -154,7 +154,7 @@ document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
     var closeBtn = document.getElementById('viewerClose');
     var prevBtn = document.getElementById('viewerPrev');
     var nextBtn = document.getElementById('viewerNext');
-    var allImages = Array.from(document.querySelectorAll('.event-image'));
+    var allImages = Array.from(document.querySelectorAll('.event-image, .landmark-image'));
     var currentIndex = 0;
 
     function openViewer(index) {
