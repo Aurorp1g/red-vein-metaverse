@@ -346,71 +346,6 @@
     opacity: 0.5;
 }
 
-.spirit-cta {
-    padding: 100px 24px;
-    background: linear-gradient(135deg, rgba(92, 0, 17, 0.8), rgba(26, 10, 10, 0.95)),
-                radial-gradient(ellipse at center, rgba(196, 30, 58, 0.3) 0%, transparent 70%);
-    text-align: center;
-}
-
-.cta-content {
-    max-width: 700px;
-    margin: 0 auto;
-}
-
-.cta-content h2 {
-    font-size: 2rem;
-    color: var(--gold);
-    margin-bottom: 25px;
-    letter-spacing: 4px;
-}
-
-.cta-content p {
-    font-size: 1.1rem;
-    color: var(--text-light);
-    line-height: 2;
-    opacity: 0.9;
-    margin-bottom: 40px;
-}
-
-.cta-buttons {
-    display: flex;
-    gap: 20px;
-    justify-content: center;
-    flex-wrap: wrap;
-}
-
-.cta-btn {
-    padding: 15px 40px;
-    border-radius: 30px;
-    text-decoration: none;
-    font-size: 1rem;
-    letter-spacing: 2px;
-    transition: all 0.3s ease;
-}
-
-.cta-btn.primary {
-    background: linear-gradient(135deg, var(--red-primary), var(--red-dark));
-    color: var(--gold);
-    border: 2px solid var(--gold);
-}
-
-.cta-btn.primary:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 10px 30px var(--shadow-red);
-}
-
-.cta-btn.secondary {
-    background: transparent;
-    color: var(--gold);
-    border: 2px solid var(--gold);
-}
-
-.cta-btn.secondary:hover {
-    background: rgba(255, 215, 0, 0.1);
-    transform: translateY(-3px);
-}
-
 @media (max-width: 768px) {
     .spirit-hero h1 {
         font-size: 2rem;
@@ -435,16 +370,6 @@
 
     .spirit-grid {
         grid-template-columns: 1fr;
-    }
-
-    .cta-buttons {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .cta-btn {
-        width: 100%;
-        max-width: 250px;
     }
 }
 
